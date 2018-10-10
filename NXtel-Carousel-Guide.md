@@ -1,5 +1,3 @@
-# NXtel Carousel Guide
-
 The current version of the NXtel Next client can be used to create a standalone teletext slideshow carousel.
 
 ## Create Content
