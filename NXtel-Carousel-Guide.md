@@ -28,7 +28,10 @@ The current version of the NXtel Next client can be used to create a standalone 
 1. Change the `value` corresponding to the `InputBinary` `key` to point to the `InputBinary.sna` file. This can be either an absolute or relative path.
 1. Change the `value` corresponding to the `PageDirectory` `key` to point to your pages directory. This can be either an absolute or relative path.
 1. Change the `value` corresponding to the `InputCSV` `key` to point to your CSV file. This can be either an absolute or relative path.
-1. Change the `value` corresponding to the `OutputBinary` `key` to point to the final carousel program to be created. This can be either an absolute or relative path, and must include the filename, with an `.sna` extension.
+1. Change the `value` corresponding to the `OutputBinary` `key` to point to the final carousel program to be created. This can be either an absolute or relative path, and must include the filename, with an `.sna` extension. 
+
+    **Note: This value should be the final filename of the file you intend to distribute. The filename is embedded inside, and the carousel won't work if you rename it after generation.**
+
     For example:
     ```
     <?xml version="1.0" encoding="utf-8" ?>
