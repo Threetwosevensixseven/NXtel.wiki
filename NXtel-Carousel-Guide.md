@@ -24,11 +24,11 @@ The current version of the NXtel Next client can be used to create a standalone 
 
 1. Copy the [`NXtelCarousel.exe`](https://github.com/Threetwosevensixseven/NXtel/blob/master/carousel/creator/csharp/NXtelCarousel/bin/Debug/NXtelCarousel.exe) and [`NXtelCarousel.exe.config`](https://github.com/Threetwosevensixseven/NXtel/blob/master/carousel/creator/csharp/NXtelCarousel/bin/Debug/NXtelCarousel.exe.config) files to a convenient directory. These comprise the .NET Framework application you will use to create the carousel file. The program will run on Windows, MaxOS and linux.
 1. Copy the [`InputBinary.sna`](https://github.com/Threetwosevensixseven/NXtel/blob/master/carousel/InputBinary.sna) file to the same directory. This is the ZX Spectrum Next template program that will be used to create your customised carousel.
-1. Edit the `InputBinary.sna` file in your favourite text editor.
-1. Change the `value` corresponding to the `InputBinary key` to point to the `InputBinary.sna` file. This can be either an absolute or relative path.
-1. Change the `value` corresponding to the `PageDirectorykey` to point to your pages directory. This can be either an absolute or relative path.
-1. Change the `value` corresponding to the `InputCSV key` to point to your CSV file. This can be either an absolute or relative path.
-1. Change the `value` corresponding to the `OutputBinary key` to point to the final carousel program to be created. This can be either an absolute or relative path, and must include the filename, with an `.sna` extension.
+1. Edit the `NXtelCarousel.exe.config` file in your favourite text editor.
+1. Change the `value` corresponding to the `InputBinary` `key` to point to the `InputBinary.sna` file. This can be either an absolute or relative path.
+1. Change the `value` corresponding to the `PageDirectory` `key` to point to your pages directory. This can be either an absolute or relative path.
+1. Change the `value` corresponding to the `InputCSV` `key` to point to your CSV file. This can be either an absolute or relative path.
+1. Change the `value` corresponding to the `OutputBinary` `key` to point to the final carousel program to be created. This can be either an absolute or relative path, and must include the filename, with an `.sna` extension.
     For example:
     ```
     <?xml version="1.0" encoding="utf-8" ?>
