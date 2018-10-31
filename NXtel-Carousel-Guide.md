@@ -3,6 +3,7 @@ The current version of the NXtel Next client can be used to create a standalone 
 ## Create Content
 
 1. Use the [ZX Net Teletext Page Editor](https://zxnet.co.uk/teletext/editor/) to create one or more pages of teletext content.  
+    **Note: Avoid the bottom row (row 24). Only rows 0..23 are displayed in NXtel.**
 1. Export each page in _BBC Micro Display RAM_ format. This will generate a file exactly 1000 bytes long.
 1. Copy the file to a convenient `Pages` directory, and rename it with a meaningful name, such as `MyFirstPage.bin`.
 1. Repeat until you have created all the content pages you want.
