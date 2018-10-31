@@ -1,3 +1,3 @@
 Welcome to the NXtel wiki!
 
-See the table of contents on the right for documentation and tutorials.
+See the table of contents sidebar for documentation and tutorials.
