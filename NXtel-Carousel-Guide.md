@@ -71,7 +71,7 @@ MacOS and Linux users will want to install _mono_. This is [available from Micro
 ## Running the Carousel
 1. Copy the output binary to your ZX Spectrum Next SD card.
 2. Boot the Next into one of the `Next` machine personalities.
-3. Use the NextZX)S browser to nagivate to the output binary, and launch it with the ENTER key.
+3. Use the NextZXOS browser to nagivate to the output binary, and launch it with the `ENTER` key.
 4. Voilà!
 
 ![BABEL FISH by horsenburger](https://github.com/Threetwosevensixseven/NXtel/raw/master/images/babel-fish.png "BABEL FISH by horsenburger")
