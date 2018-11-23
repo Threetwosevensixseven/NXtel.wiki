@@ -5,7 +5,7 @@ You need to reconnect the wifi every time you join a new access point.
 
 Once you've connected, it will automatically connect to that one access point after that.  
 
-But it doesn't remember multiple access points and passwords like phones do. So you need to manually rejoin your home AP again if you join an event AP then come home again.  
+But it doesn't remember multiple access points and passwords like phones do. So you need to manually rejoin each new AP every time you move the location of your Next.
 
 ## Running Terminal
 Tim's terminal program is in the gitlab distro at [`/Demos/UART/Terminal.bas`](https://gitlab.com/thesmog358/tbblue/raw/master/demos/uart/TERMINAL.BAS?inline=false). 
