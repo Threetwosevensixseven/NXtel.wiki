@@ -1,0 +1,44 @@
+# Client
+* ~Conceal/reveal~   
+* RTC onscreen   
+* Out-of-band server communication  
+* Progressive enhancements (time, timezone)  
+* Logins  
+* Telesoftware autolaunching  
+* Status icons  
+* Connection timeouts  
+* Page retrieval timeouts  
+* Partial frame rendering for multiple +IPD packets  
+* Network settings menu  
+* ESP connection wizard  
+* ESP reset  
+* ESP baudrate auto-sensing  
+* ESP baudrate changing  
+* Writing and sending mailbox messages  
+* Receiving and viewing mailbox messages  
+* Help  
+
+# Server
+* Out-of-band client communication  
+* RSS feed dynamic pages  
+* Logins  
+* User-specific content  
+* Plugin system for retrieving external content  
+* Gateways: 
+  * Telstar
+  * IRATA.ONLINE
+  * MUFF
+  * telnet
+  * email  
+
+# Page Manager
+* User-specific content  
+* Mailbox management  
+* Page range responsibility for page editors  
+* Writing and sending mailbox messages  
+* Receiving and viewing mailbox messages  
+* User directory ands permissions system  
+
+# Tools
+* Encode pages for static content serving  
+* Telesoftware network installer  
