@@ -5,7 +5,7 @@
 * Progressive enhancements (time, timezone)  
 * Logins  
 * Telesoftware autolaunching  
-* Status icons  
+* ~Status icons~  
 * Connection timeouts  
 * Page retrieval timeouts  
 * Partial frame rendering for multiple +IPD packets  
