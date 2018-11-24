@@ -9,7 +9,7 @@
 * Connection timeouts  
 * Page retrieval timeouts  
 * Partial frame rendering for multiple +IPD packets  
-* Network settings menu  
+* Network settings menu:  
   * ESP connection wizard  
   * ESP reset  
   * ESP baudrate auto-sensing  
