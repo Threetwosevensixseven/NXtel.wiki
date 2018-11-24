@@ -10,10 +10,10 @@
 * Page retrieval timeouts  
 * Partial frame rendering for multiple +IPD packets  
 * Network settings menu  
-* ESP connection wizard  
-* ESP reset  
-* ESP baudrate auto-sensing  
-* ESP baudrate changing  
+  * ESP connection wizard  
+  * ESP reset  
+  * ESP baudrate auto-sensing  
+  * ESP baudrate changing  
 * Writing and sending mailbox messages  
 * Receiving and viewing mailbox messages  
 * Help  
