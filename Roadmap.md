@@ -18,12 +18,12 @@
 * Receiving and viewing mailbox messages  
 * Specify connect ID on commandline startup
 * Specify server and port on commandline startup
-* nxtel://www.xxx.yyy.zzz:port support
+* `nxtel://www.xxx.yyy.zzz:port` support
 * Help  
 * `* PageNo ENTER` keyboard feedback at the top of the screen, like Teletext
 * Bufferedkeyboard entry mode between when `*` and `ENTER` are pressed, allowing for backspace before sending to server
 * Keyboard beep feedback (tritone depending on shift keys?)
-* Move to .nex or .dotn app format, instead of .sna
+* Move to `.nex` or `.dotn` app format, instead of `.sna`
 
 # Server
 * Out-of-band client communication  
