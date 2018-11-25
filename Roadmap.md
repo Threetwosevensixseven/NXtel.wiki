@@ -18,6 +18,7 @@
 * Receiving and viewing mailbox messages  
 * Specify connect ID on commandline startup
 * Specify server and port on commandline startup
+* nxtel://www.xxx.yyy.zzz:port support
 * Help  
 
 # Server
