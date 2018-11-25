@@ -23,6 +23,7 @@
 * RSS feed dynamic pages  
 * Logins  
 * User-specific content  
+* _Hidden_ flag. Allows secret pages like treasure hunts etc.
 * Plugin system for retrieving external content  
 * Gateways: 
   * Telstar
@@ -35,6 +36,8 @@
 * User-specific content  
 * Mailbox management  
 * Page range responsibility for page editors  
+* _Published_ flag. Allows WIP to be hidden from other page managers.
+* _Hidden_ flag. Allows secret pages like treasure hunts etc.
 * Writing and sending mailbox messages  
 * Receiving and viewing mailbox messages  
 * User directory ands permissions system  
