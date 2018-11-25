@@ -16,6 +16,8 @@
   * ESP baudrate changing  
 * Writing and sending mailbox messages  
 * Receiving and viewing mailbox messages  
+* Specify connect ID on commandline startup
+* Specify server and port on commandline startup
 * Help  
 
 # Server
