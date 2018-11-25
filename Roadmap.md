@@ -38,6 +38,10 @@
   * MUFF
   * telnet
   * email  
+* Implement `Next Page` and `Next Frame` checkboxes on page routes:
+  1. If you were on page 123a, and 123b existed, `Next Frame` would go to 123b. But if `Next Frame` didn't exist it would go back to the main index (1a, which is specified in the app config file).
+  2. If you were on page 123a..z, and 124a existed, `Next Page` would go to 124a. Otherwise to the main index.
+  3. If both boxes were checked, from 123a it would try to go 123b first, then to 124a, then to main index.
 
 # Page Manager
 * User-specific content  
