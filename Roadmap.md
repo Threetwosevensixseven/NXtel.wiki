@@ -20,8 +20,8 @@
 * Specify server and port on commandline startup
 * nxtel://www.xxx.yyy.zzz:port support
 * Help  
-* *PageNoENTER keyboard feedback at the top of the screen, like Teletext
-* Bufferedkeyboard entry mode between when * and ENTER are pressed, allowing for backspace before sending to server
+* `* PageNo ENTER` keyboard feedback at the top of the screen, like Teletext
+* Bufferedkeyboard entry mode between when `*` and `ENTER` are pressed, allowing for backspace before sending to server
 * Keyboard beep feedback (tritone depending on shift keys?)
 
 # Server
