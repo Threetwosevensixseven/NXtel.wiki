@@ -24,6 +24,8 @@
 * Bufferedkeyboard entry mode between when `*` and `ENTER` are pressed, allowing for backspace before sending to server
 * ~Keyboard beep feedback (tritone depending on shift keys)~
 * Move to `.nex` or `.dotn` app format, instead of `.sna`
+* 
+
 
 # Server
 * Out-of-band client communication  
@@ -53,7 +55,6 @@
 * Receiving and viewing mailbox messages  
 * User directory ands permissions system  
 
-
 # Tools
 * Encode pages for static content serving  
 * Telesoftware network installer  
@@ -64,3 +65,8 @@
 * Page Manager Guide (wiki)
 * Add documentation as online NXtel pages
 * Hyperlinks on route entries to edit target page (calculated dynamically at time of clicking)
+
+# Infrastructure
+* URL Expander
+* HAProxy
+* HTTPS reverse proxy `JUDITH->ELISE`
