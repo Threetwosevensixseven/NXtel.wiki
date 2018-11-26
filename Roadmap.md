@@ -24,7 +24,6 @@
 * Bufferedkeyboard entry mode between when `*` and `ENTER` are pressed, allowing for backspace before sending to server
 * ~Keyboard beep feedback (tritone depending on shift keys)~
 * Move to `.nex` or `.dotn` app format, instead of `.sna`
-* Failover to '.bin' fallback
 
 
 # Server
@@ -54,6 +53,7 @@
 * Writing and sending mailbox messages  
 * Receiving and viewing mailbox messages  
 * User directory ands permissions system  
+* Failover to '.bin' fallback
 
 # Tools
 * Encode pages for static content serving  
