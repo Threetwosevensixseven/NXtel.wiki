@@ -24,7 +24,7 @@
 * Bufferedkeyboard entry mode between when `*` and `ENTER` are pressed, allowing for backspace before sending to server
 * ~Keyboard beep feedback (tritone depending on shift keys)~
 * Move to `.nex` or `.dotn` app format, instead of `.sna`
-* 
+* Failover to '.bin' fallback
 
 
 # Server
