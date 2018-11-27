@@ -24,7 +24,7 @@
 * Bufferedkeyboard entry mode between when `*` and `ENTER` are pressed, allowing for backspace before sending to server
 * ~Keyboard beep feedback (tritone depending on shift keys)~
 * Move to `.nex` or `.dotn` app format, instead of `.sna`
-
+* Add special keys for FastText (`Symbol+Caps+Colour`, sends `**Colour#` where Colour is 0..7)
 
 # Server
 * Out-of-band client communication  
@@ -43,6 +43,7 @@
   1. If you were on page 123a, and 123b existed, `Next Frame` would go to 123b. But if `Next Frame` didn't exist it would go back to the main index (1a, which is specified in the app config file).
   2. If you were on page 123a..z, and 124a existed, `Next Page` would go to 124a. Otherwise to the main index.
   3. If both boxes were checked, from 123a it would try to go 123b first, then to 124a, then to main index.
+* ~Add FastText routes (`**Colour#` where Colour is 0..7)~
 * Edit history comments, like github... ;-)
 
 # Page Manager
@@ -53,8 +54,11 @@
 * _Hidden_ flag. Allows secret pages like treasure hunts etc.
 * Writing and sending mailbox messages  
 * Receiving and viewing mailbox messages  
-* User directory ands permissions system  
-* Failover to '.bin' fallback
+* User directory and permissions system  
+* Failover to `.bin` fallback
+* ~Add FastText routes (`**Colour#` where Colour is 0..7)~
+* Filter page list to only show primary 'a' frames or not. Persist filter, which needs:
+* Per-user persistable options (key/value pairs) in the db
 
 # Tools
 * Encode pages for static content serving  
