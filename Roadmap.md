@@ -24,7 +24,7 @@
 * Bufferedkeyboard entry mode between when `*` and `ENTER` are pressed, allowing for backspace before sending to server
 * ~Keyboard beep feedback (tritone depending on shift keys)~
 * Move to `.nex` or `.dotn` app format, instead of `.sna`
-* Add special keys for FastText (`Symbol+Caps+Colour`, sends `**Colour#` where Colour is 0..7)
+* ~Add special keys for FastText (`Symbol+Caps+Colour`, sends `**Colour#` where Colour is 0..7)~
 
 # Server
 * Out-of-band client communication  
