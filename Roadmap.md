@@ -25,6 +25,7 @@
 * ~Keyboard beep feedback (tritone depending on shift keys)~
 * Move to `.nex` or `.dotn` app format, instead of `.sna`
 * ~Add special keys for FastText (`Symbol+Caps+Colour`, sends `**Colour#` where Colour is 0..7)~
+* ~Next Page and Next Frame routing~
 
 # Server
 * Out-of-band client communication  
@@ -39,12 +40,12 @@
   * MUFF
   * telnet
   * email  
-* Implement `Next Page` and `Next Frame` checkboxes on page routes:
-  1. If you were on page 123a, and 123b existed, `Next Frame` would go to 123b. But if `Next Frame` didn't exist it would go back to the main index (1a, which is specified in the app config file).
-  2. If you were on page 123a..z, and 124a existed, `Next Page` would go to 124a. Otherwise to the main index.
-  3. If both boxes were checked, from 123a it would try to go 123b first, then to 124a, then to main index.
-* ~Add FastText routes (`**Colour#` where Colour is 0..7)~
-* Edit history comments, like github... ;-)
+* ~Implement `Next Page` and `Next Frame` checkboxes on page routes:~  
+  1. ~If you were on page 123a, and 123b existed, `Next Frame` would go to 123b. But if `Next Frame` didn't exist it would go back to the main index (1a, which is specified in the app config file).~  
+  2. ~If you were on page 123a..z, and 124a existed, `Next Page` would go to 124a. Otherwise to the main index.~  
+  3. ~If both boxes were checked, from 123a it would try to go 123b first, then to 124a, then to main index.~  
+* ~Add FastText routes (`**Colour#` where Colour is 0..7)~  
+* Edit history comments, like github... ;-)  
 
 # Page Manager
 * User-specific content  
@@ -59,13 +60,14 @@
 * ~Add FastText routes (`**Colour#` where Colour is 0..7)~
 * Filter page list to only show primary 'a' frames or not. Persist filter, which needs:
 * Per-user persistable options (key/value pairs) in the db
+* ~Markdown help pages, images and context-sensitive help on page manager pages~
 
 # Tools
 * Encode pages for static content serving  
 * Telesoftware network installer  
 * Convert from:  
   * URL to .tt8 file  
-  *. tt8 file to URL  
+  * . tt8 file to URL  
   * URL to .tt7 file  
   * .tt7 file to URL  
   * .tt7 file to .tt8 file  
