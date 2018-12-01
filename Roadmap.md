@@ -2,7 +2,7 @@
 * ~Conceal/reveal~   
 * RTC onscreen   
 * Out-of-band server communication  
-* Progressive enhancements (time, timezone)  
+* Progressive enhancements via telnet IAC DO NEW-ENVIRON negotiation (time, timezone)
 * Logins  
 * Telesoftware autolaunching  
 * ~Status icons~  
@@ -63,6 +63,13 @@
 # Tools
 * Encode pages for static content serving  
 * Telesoftware network installer  
+* Convert from:  
+  * URL to .tt8 file  
+  *. tt8 file to URL  
+  * URL to .tt7 file  
+  * .tt7 file to URL  
+  * .tt7 file to .tt8 file  
+  * .tt8 file to .tt7 file  
 
 # Docs
 * Running NXtel on an Emulator (wiki)
