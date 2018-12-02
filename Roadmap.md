@@ -61,17 +61,20 @@
 * Filter page list to only show primary 'a' frames or not. Persist filter, which needs:
 * Per-user persistable options (key/value pairs) in the db
 * ~Markdown help pages, images and context-sensitive help on page manager pages~
+* ~Automatically merge in help pages from the GitHub wiki~
+* ~Persist session cookies after the browser is closed~
 
 # Tools
 * Encode pages for static content serving  
 * Telesoftware network installer  
-* Convert from:  
-  * URL to .tt8 file  
-  * . tt8 file to URL  
-  * URL to .tt7 file  
-  * .tt7 file to URL  
-  * .tt7 file to .tt8 file  
-  * .tt8 file to .tt7 file  
+* ~Convert from:~  
+  * ~URL to .tt8 file~  
+  * ~.tt8 file to URL~  
+  * ~URL to .tt7 file~  
+  * ~.tt7 file to URL~  
+  * ~.tt7 file to .tt8 file~  
+  * ~.tt8 file to .tt7 file~ 
+  * ~Send any teletext file to NXtel, Edit-tf or ZXInfo in the browser~ 
 
 # Docs
 * Running NXtel on an Emulator (wiki)
