@@ -66,7 +66,7 @@
 * ~Support strikethrough text in markdown help pages~
 
 ## Tools
-* Encode pages for static content serving  
+* ~Encode pages for static content serving~  
 * Telesoftware network installer  
 * ~Convert from:~  
   * ~URL to .tt8 file~  
