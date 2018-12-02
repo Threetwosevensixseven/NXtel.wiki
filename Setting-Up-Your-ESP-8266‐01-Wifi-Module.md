@@ -1,4 +1,4 @@
-# Connecting ESP to wifi
+## Connecting ESP to wifi
 The end of the ESP with the wiggly antenna traces points towards the left edge of the board (when reading the TB Blue logo the right way up).
 
 You need to reconnect the wifi every time you join a new access point.  
@@ -7,21 +7,21 @@ Once you've connected, it will automatically connect to that one access point af
 
 But it doesn't remember multiple access points and passwords like phones do. So you need to manually rejoin each new AP every time you move the location of your Next.
 
-## Running Terminal
+### Running Terminal
 Tim's terminal program is in the gitlab distro at [`/Demos/UART/Terminal.bas`](https://gitlab.com/thesmog358/tbblue/raw/master/demos/uart/TERMINAL.BAS?inline=false). 
 
 Just load from browser and `RUN`.  
 
 Terminal starts off at 115200 baud.  
 
-## Testing ESP Connection
+### Testing ESP Connection
 Type `AT[ENTER]`. If it responds OK then the ESP is also defaulting to 115200. This is good. If not, it's a bit of a mare setting a new default and getting it to stick. Hopefully you won't need to do this. 
 
 If you need help with this, or generally getting your ESP connected, email me at robin.verhagen.guest@gmail.com, or message [Robin](https://www.facebook.com/threetwosevensixseven) or [Tim](https://www.facebook.com/tim.gilberts) on Facebook.  
 
 Remember there is no backspace here, as the terminal sends each key as you press it. So if you screw up, just hit enter then retype the command from the beginning.  
 
-## Checking ESP mode
+### Checking ESP mode
 Type `AT+CWMODE?[ENTER]`.
 
 Response is a number from 1-3:  
@@ -31,26 +31,26 @@ Response is a number from 1-3:
 
 1 and 3 are ok. If it replied 2, type `AT+CWMODE=1[ENTER]` to switch to station mode.
 
-## Listing Wifi Access Points
+### Listing Wifi Access Points
 Type `AT+CWLAP[ENTER]` to list the wifi access points.  
 
 If the screen fills up hit any key to scroll.  
 
 I think it only shows 2.5GHz access points, so 5GHz are a no-no.  
 
-## Joining Wifi Access Point
+### Joining Wifi Access Point
 Type `AT+CWJAP="MyAccessPointName","MyPassword"[ENTER]` to connect.  
 
 Should say OK if joined.  
 
-## Confiming Your Wifi Connection
+### Confiming Your Wifi Connection
 Optionally, type `AT+CWJAP?[ENTER]` to confirm the AP you are connected to.  
 
 Optionally, type `AT+CIFSR[ENTER]` to confirm your new IP and mac address.
 
 Once connected to the AP, you are safe to power off the Next or unplug the ESP, and you should automatically rejoin the AP on power on.  
 
-# Running NXtel
+## Running NXtel
 Latest NXtel client is always [here](https://github.com/Threetwosevensixseven/NXtel/raw/master/bin/NXtel.sna).
 
 Launch NXtel. Wait for main menu to appear.  
@@ -89,4 +89,4 @@ NXtel servers are stored in the `NXtel.cfg` file. This is created on launch if i
 
 Have fun!  
 
-SevenFFF / Robin Verhagen-Guest
+_SevenFFF_ / _Robin Verhagen-Guest_
