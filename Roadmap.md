@@ -1,4 +1,4 @@
-# Client
+## Client
 * ~Conceal/reveal~   
 * RTC onscreen   
 * Out-of-band server communication  
@@ -27,7 +27,7 @@
 * ~Add special keys for FastText (`Symbol+Caps+Colour`, sends `**Colour#` where Colour is 0..7)~
 * ~Next Page and Next Frame routing~
 
-# Server
+## Server
 * Out-of-band client communication  
 * RSS feed dynamic pages  
 * Logins  
@@ -47,7 +47,7 @@
 * ~Add FastText routes (`**Colour#` where Colour is 0..7)~  
 * Edit history comments, like github... ;-)  
 
-# Page Manager
+## Page Manager
 * User-specific content  
 * Mailbox management  
 * Page range responsibility for page editors  
@@ -65,7 +65,7 @@
 * ~Persist session cookies after the browser is closed~
 * ~Support strikethrough text in markdown help pages~
 
-# Tools
+## Tools
 * Encode pages for static content serving  
 * Telesoftware network installer  
 * ~Convert from:~  
@@ -77,14 +77,14 @@
   * ~.tt8 file to .tt7 file~ 
   * ~Send any teletext file to NXtel, Edit-tf or ZXInfo in the browser~ 
 
-# Docs
+## Docs
 * Running NXtel on an Emulator (wiki)
 * Connecting to NXtel from TELSTAR BBC BASIC client (wiki)
 * Page Manager Guide (wiki)
 * Add documentation as online NXtel pages
 * Hyperlinks on route entries to edit target page (calculated dynamically at time of clicking)
 
-# Infrastructure
+## Infrastructure
 * URL Expander
 * HAProxy
 * HTTPS reverse proxy `JUDITH->ELISE`
