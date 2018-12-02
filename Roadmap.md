@@ -63,6 +63,7 @@
 * ~Markdown help pages, images and context-sensitive help on page manager pages~
 * ~Automatically merge in help pages from the GitHub wiki~
 * ~Persist session cookies after the browser is closed~
+* ~Support strikethrough text in markdown help pages~
 
 # Tools
 * Encode pages for static content serving  
