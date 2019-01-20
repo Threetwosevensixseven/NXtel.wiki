@@ -56,13 +56,13 @@ Latest stable NXtel clients are always available. Wendy Build has been tested wi
 * Wendy Build: [download](https://github.com/Threetwosevensixseven/NXtel/raw/master/stable/prod/NXtel.nex).
 * Test Build: [download](https://github.com/Threetwosevensixseven/NXtel/raw/master/stable/test/NXtel.nex).
 
-Copy the NXtel.nex file to your Next's SD card.
+Copy the `NXtel.nex` file to your Next's SD card.
 
 Launch NXtel from the NextZXOS Browser menu.
 
-Wait for the loading screen then the main menu to appear. If it doesn't, you may have an old version of the NEXLOAD dot command. If so, [download a compatible version](https://github.com/Threetwosevensixseven/NexCreator/raw/master/nexload/NEXLOAD) and copy it into your SD card's DOT directory, reboot NextZXOS with F4 (or MF+4), and try again.
+Wait for the loading screen then the main menu to appear. If it doesn't, you may have an old version of the `NEXLOAD` dot command. If so, [download a compatible version](https://github.com/Threetwosevensixseven/NexCreator/raw/master/nexload/NEXLOAD) and copy it into your SD card's DOT directory, reboot NextZXOS with `F4` (or `MF+4`), and try again.
 
-From the main menu.
+From the main menu:
 
 1 for Connect.  
 
