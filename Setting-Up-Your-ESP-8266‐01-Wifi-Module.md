@@ -51,9 +51,18 @@ Optionally, type `AT+CIFSR[ENTER]` to confirm your new IP and mac address.
 Once connected to the AP, you are safe to power off the Next or unplug the ESP, and you should automatically rejoin the AP on power on.  
 
 ## Running NXtel
-Latest stable NXtel client is always [here](https://github.com/Threetwosevensixseven/NXtel/raw/master/bin/NXtel.nex).
+Latest stable NXtel clients are always available. Wendy Build has been tested with the main Wendy server, which is what you should usually use. If you want to test the latest protocol changes or you are a page editor for the Test server, you might want to use the download link for the Test Build, which will have been tested with the Test server.
 
-Launch NXtel. Wait for main menu to appear.  
+* Wendy Build: [download](https://github.com/Threetwosevensixseven/NXtel/raw/master/stable/prod/NXtel.nex).
+* Test Build: [download](https://github.com/Threetwosevensixseven/NXtel/raw/master/stable/test/NXtel.nex).
+
+Copy the NXtel.nex file to your Next's SD card.
+
+Launch NXtel from the NextZXOS Browser menu.
+
+Wait for the loading screen then the main menu to appear. If it doesn't, you may have an old version of the NEXLOAD dot command. If so, [download a compatible version](https://github.com/Threetwosevensixseven/NexCreator/raw/master/nexload/NEXLOAD) and copy it into your SD card's DOT directory, reboot NextZXOS with F4 (or MF+4), and try again.
+
+From the main menu.
 
 1 for Connect.  
 
