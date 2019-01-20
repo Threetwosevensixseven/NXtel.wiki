@@ -51,13 +51,13 @@ Optionally, type `AT+CIFSR[ENTER]` to confirm your new IP and mac address.
 Once connected to the AP, you are safe to power off the Next or unplug the ESP, and you should automatically rejoin the AP on power on.  
 
 ## Running NXtel
-Latest NXtel client is always [here](https://github.com/Threetwosevensixseven/NXtel/raw/master/bin/NXtel.sna).
+Latest stable NXtel client is always [here](https://github.com/Threetwosevensixseven/NXtel/raw/master/bin/NXtel.nex).
 
 Launch NXtel. Wait for main menu to appear.  
 
 1 for Connect.  
 
-2 for NXtel (public). None of the other options currently work fully.  
+2 for NXtel (Wendy). Some of the other servers currently don't work.  
 
 If all goes well you will see the server welcome screen with date and time.  
 
