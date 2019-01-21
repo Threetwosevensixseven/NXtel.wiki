@@ -51,10 +51,9 @@ Optionally, type `AT+CIFSR[ENTER]` to confirm your new IP and mac address.
 Once connected to the AP, you are safe to power off the Next or unplug the ESP, and you should automatically rejoin the AP on power on.  
 
 ## Running NXtel
-Latest stable NXtel clients are always available. Wendy Build has been tested with the main Wendy server, which is what you should usually use. If you want to test the latest protocol changes or you are a page editor for the Test server, you might want to use the download link for the Test Build, which will have been tested with the Test server.
+Latest stable NXtel clients are on the [Releases](https://github.com/Threetwosevensixseven/NXtel/releases/latest) page. Releases should be suitable for connecting to the __Wendy__ server (`nx.nxtel.org:23280`).
 
-* Wendy Build: [download](https://github.com/Threetwosevensixseven/NXtel/raw/master/stable/prod/NXtel.nex).
-* Test Build: [download](https://github.com/Threetwosevensixseven/NXtel/raw/master/stable/test/NXtel.nex).
+We use the __Test__ server (`nx.nxtel.org:23281`) for developing and testing protocol enhancements. If you have difficulties connecting to the __Test__ server, you may wish to try [latest Test Build](https://github.com/Threetwosevensixseven/NXtel/raw/master/stable/test/NXtel.nex).
 
 Copy the `NXtel.nex` file to your Next's SD card.
 
@@ -66,7 +65,7 @@ From the main menu:
 
 1 for Connect.  
 
-2 for NXtel (Wendy). Some of the other servers currently don't work.  
+2 for __NXtel (Wendy)__. Some of the other servers currently don't work.  
 
 If all goes well you will see the server welcome screen with date and time.  
 
