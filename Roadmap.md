@@ -26,7 +26,7 @@
 * ~Move to `.nex` or `.dotn` app format, instead of `.sna`~
 * ~Add special keys for FastText (`Symbol+Caps+Colour`, sends `**Colour#` where Colour is 0..7)~
 * ~Next Page and Next Frame routing~
-* ~Prestel character set for COMMSTAR compatibility~
+* ~Prestel character set as well as teletext~
 * Terminate rendering work with NUL for variable size pages
 * Space trimming for small page size
 
