@@ -23,9 +23,12 @@
 * `* PageNo ENTER` keyboard feedback at the top of the screen, like Teletext
 * Bufferedkeyboard entry mode between when `*` and `ENTER` are pressed, allowing for backspace before sending to server
 * ~Keyboard beep feedback (tritone depending on shift keys)~
-* Move to `.nex` or `.dotn` app format, instead of `.sna`
+* ~Move to `.nex` or `.dotn` app format, instead of `.sna`~
 * ~Add special keys for FastText (`Symbol+Caps+Colour`, sends `**Colour#` where Colour is 0..7)~
 * ~Next Page and Next Frame routing~
+* ~Prestel character set for COMMSTAR compatibility~
+* Terminate rendering work with NUL for variable size pages
+* Space trimming for small page size
 
 ## Server
 * Out-of-band client communication  
@@ -45,7 +48,10 @@
   2. ~If you were on page 123a..z, and 124a existed, `Next Page` would go to 124a. Otherwise to the main index.~  
   3. ~If both boxes were checked, from 123a it would try to go 123b first, then to 124a, then to main index.~  
 * ~Add FastText routes (`**Colour#` where Colour is 0..7)~  
-* Edit history comments, like github... ;-)  
+* Edit history comments, like github 
+* ~Prestel character set for COMMSTAR compatibility~
+* ~Terminate sent pages with NUL for variable size pages~
+* ~Space trimming for small page size~
 
 ## Page Manager
 * User-specific content  
