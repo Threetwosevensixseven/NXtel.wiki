@@ -28,7 +28,7 @@
 * ~Next Page and Next Frame routing~
 * ~Prestel character set as well as teletext~
 * Terminate rendering work with NUL for variable size pages
-* Space trimming for small page size
+* ~Space trimming for small page size~
 
 ## Server
 * Out-of-band client communication  
