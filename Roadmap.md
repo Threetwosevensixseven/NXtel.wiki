@@ -85,7 +85,7 @@
 
 ## Docs
 * Running NXtel on an Emulator (wiki)
-* Connecting to NXtel from TELSTAR BBC BASIC client (wiki)
+* ~Connecting to NXtel from TELSTAR BBC BASIC client (wiki)~
 * Page Manager Guide (wiki)
 * Add documentation as online NXtel pages
 * Hyperlinks on route entries to edit target page (calculated dynamically at time of clicking)
