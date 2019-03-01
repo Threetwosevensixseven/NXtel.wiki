@@ -1,14 +1,14 @@
 ## Client
 * ~Conceal/reveal~   
-* RTC onscreen   
-* Out-of-band server communication  
-* Progressive enhancements via telnet IAC DO NEW-ENVIRON negotiation (time, timezone)
+* RTC onscreen <img src="https://github.com/Threetwosevensixseven/NXtel/raw/master/images/wip.png" alt="WIP" width="40"/>  
+* Out-of-band server communication <img src="https://github.com/Threetwosevensixseven/NXtel/raw/master/images/wip.png" alt="WIP" width="40"/>  
+* Progressive enhancements via telnet IAC DO NEW-ENVIRON negotiation (time, timezone) <img src="https://github.com/Threetwosevensixseven/NXtel/raw/master/images/wip.png" alt="WIP" width="40"/>  
 * Logins  
 * Telesoftware autolaunching  
 * ~Status icons~  
 * Connection timeouts  
 * Page retrieval timeouts  
-* Partial frame rendering for multiple +IPD packets  
+* Partial frame rendering for multiple +IPD packets <img src="https://github.com/Threetwosevensixseven/NXtel/raw/master/images/wip.png" alt="WIP" width="40"/>  
 * Network settings menu:  
   * ESP connection wizard  
   * ESP reset  
@@ -31,7 +31,7 @@
 * ~Space trimming for small page size~
 
 ## Server
-* Out-of-band client communication  
+* Out-of-band client communication <img src="https://github.com/Threetwosevensixseven/NXtel/raw/master/images/wip.png" alt="WIP" width="40"/>  
 * RSS feed dynamic pages  
 * Logins  
 * User-specific content  
@@ -84,6 +84,8 @@
   * ~.tt7 file to .tt8 file~  
   * ~.tt8 file to .tt7 file~ 
   * ~Send any teletext file to NXtel, Edit-tf or ZXInfo in the browser~ 
+  * Compress .tt7 files with control codes
+  * Add a teletext/prestel encoding option
 
 ## Docs
 * Running NXtel on an Emulator (wiki)
