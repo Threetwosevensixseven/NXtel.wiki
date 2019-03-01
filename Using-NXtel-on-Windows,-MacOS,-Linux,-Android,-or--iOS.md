@@ -1,4 +1,4 @@
-While the [ZX Spectrum Next client](https://github.com/Threetwosevensixseven/NXtel/releases) is the most glorious, hands-on way to use **NXtel**, not every one has (or can get) a Next. 
+While the [ZX Spectrum Next client](https://github.com/Threetwosevensixseven/NXtel/releases) is the most glorious, hands-on way to use **NXtel**, not every one has (or can get) a Next yet. 
 
 Fortunately there is a crossplatform client freely available, as part of [Richard T Russell](https://en.wikipedia.org/wiki/Richard_T._Russell)'s excellent [BBC BASIC for SDL2.0](http://www.bbcbasic.co.uk/bbcsdl/index.html) - a great project in it's own right, well worth exploring.
 
