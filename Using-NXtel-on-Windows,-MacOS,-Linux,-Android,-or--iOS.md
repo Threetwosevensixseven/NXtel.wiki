@@ -6,10 +6,9 @@ Fortunately there is a crossplatform client freely available, as part of [Richar
 
 Download the correct version for your operating system from [here](http://www.bbcbasic.co.uk/bbcsdl/index.html).
 
-## Windows
-
 Instructions for setting up on Windows follow. Instructions for other operating systems will be added later. If you use one of these OSs, you can probably figure it out after reading the Windows instructions.
 
+## Windows  
 ### Install
 Unzip the downloaded file into a directory of your choice. As a Windows user, I decided not to put it in `Program Files`, so I created a directory called `C:\bbc\bbcsdl20_1.01a` (as it was v1.01a I was downloading).
 
