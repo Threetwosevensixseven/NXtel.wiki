@@ -16,7 +16,7 @@
 
 ### How do I download telesoftware?
 
-## What's the difference between ViewData, videotex and teletext?
+### What's the difference between ViewData, videotex and teletext?
 
 ### Why is it called NXtel?
 
