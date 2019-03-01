@@ -52,7 +52,7 @@
 * ~Prestel character set for COMMSTAR compatibility~
 * ~Terminate sent pages with NUL for variable size pages~
 * ~Space trimming for small page size~
-* ~Rolling carousel of pages. For specific functionality, or to support recording CEEFAX newsreel-style videos for demos~
+* Rolling carousel of pages. For specific functionality, or to support recording CEEFAX newsreel-style videos for demos  <img src="https://github.com/Threetwosevensixseven/NXtel/raw/master/images/wip.png" alt="WIP" width="40"/>  
 
 ## Page Manager
 * User-specific content  
@@ -85,7 +85,7 @@
   * ~.tt8 file to .tt7 file~ 
   * ~Send any teletext file to NXtel, Edit-tf or ZXInfo in the browser~ 
   * Compress .tt7 files with control codes
-  * Add a teletext/prestel encoding option
+  * Add a teletext/prestel encoding option to the convertor
 
 ## Docs
 * Running NXtel on an Emulator (wiki)
