@@ -52,6 +52,7 @@
 * ~Prestel character set for COMMSTAR compatibility~
 * ~Terminate sent pages with NUL for variable size pages~
 * ~Space trimming for small page size~
+* ~Rolling carousel of pages. For specific functionality, or to support recording CEEFAX newsreel-style videos for demos~
 
 ## Page Manager
 * User-specific content  
@@ -70,6 +71,7 @@
 * ~Automatically merge in help pages from the GitHub wiki~
 * ~Persist session cookies after the browser is closed~
 * ~Support strikethrough text in markdown help pages~
+* ~Page fields to support rolling carousel of pages (enable and duration)~
 
 ## Tools
 * ~Encode pages for static content serving~  
