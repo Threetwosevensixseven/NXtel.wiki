@@ -92,7 +92,7 @@
 * ~Connecting to NXtel from TELSTAR BBC BASIC client (wiki)~
 * Page Manager Guide (wiki)
 * Add documentation as online NXtel pages
-* Hyperlinks on route entries to edit target page (calculated dynamically at time of clicking)
+* ~Hyperlinks on route entries to edit target page (calculated dynamically at time of clicking)~
 * FAQ <img src="https://github.com/Threetwosevensixseven/NXtel/raw/master/images/wip.png" alt="WIP" width="40"/>  
 
 ## Infrastructure
