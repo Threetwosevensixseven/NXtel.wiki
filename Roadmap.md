@@ -93,7 +93,8 @@
 * Page Manager Guide (wiki)
 * Add documentation as online NXtel pages
 * ~Hyperlinks on route entries to edit target page (calculated dynamically at time of clicking)~
-* FAQ <img src="https://github.com/Threetwosevensixseven/NXtel/raw/master/images/wip.png" alt="WIP" width="40"/>  
+* FAQ <img src="https://github.com/Threetwosevensixseven/NXtel/raw/master/images/wip.png" alt="WIP" width="40"/>
+* ~Running NXtel in the TELSTAR multiplatform client (wiki)~  
 
 ## Infrastructure
 * URL Expander
