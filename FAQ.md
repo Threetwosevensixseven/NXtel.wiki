@@ -1,7 +1,7 @@
 ## NXtel Questions
 
 ### What is NXtel?
-NXtel is a complete videotex BBS system using teletext graphics, designed to be used by modern, retro and mobile devices. We provide a dedicated client for the [ZX Spectrum Next](https://www.specnext.com/about/), a server, and a page manager for creating and editing content.   
+NXtel is a complete viewdata BBS system using teletext graphics, designed to be used by modern, retro and mobile devices. We provide a dedicated client for the [ZX Spectrum Next](https://www.specnext.com/about/), a server, and a page manager for creating and editing content.   
 
 ### How do I use NXtel with a ZX Spectrum Next?
 Follow the installation instructions for the most recent release on the [NXtel Releases](https://github.com/Threetwosevensixseven/NXtel/releases/latest) page.
@@ -30,15 +30,33 @@ NXtel requires a recent copy of the `.nexload` dot command to run. If NXtel does
 ### Why does NXtel sometimes freeze up?
 If you have a Real Time Clock (RTC) fitted to your Next, NXtel also requires a recent copy of `RTC.SYS`. Copy [this](https://gitlab.com/thesmog358/tbblue/raw/master/nextzxos/RTC.SYS?inline=false) file to the `c:/NextZXOS` directory, then try to run NXtel again.
 
-Of course it could also be a bug! NXtel is still in development, so please create a [new GitHub issue](https://github.com/Threetwosevensixseven/NXtel/issues) or find me in the [ZX Spextrum Next](https://www.facebook.com/groups/specnext/) Facebook group.
+Of course it could also be a bug! NXtel is still in development, so please create a [new GitHub issue](https://github.com/Threetwosevensixseven/NXtel/issues) or find [me](https://github.com/Threetwosevensixseven) in the [ZX Spectrum Next](https://www.facebook.com/groups/specnext/) Facebook group.
 
-### What's the difference between NXtel's TEST and WENDY servers?
+### What's the difference between NXtel's _WENDY_ and _TEST_ servers?
+_WENDY_ is the main live server, where all the interesting content is. This is what you should normally connect to.
+
+_TEST_ is where we try out and test new features, without breaking the main live server. Sometimes you might need an experimental test version of the NXtel client to connect to this, which you can find [here](https://github.com/Threetwosevensixseven/NXtel/raw/master/bin/NXtel.nex). 
 
 ### How do I connect to other servers?
+There are a few other viewdata servers, maintained by enthusiastic retro communities. [Tetrachloromethane](http://www.ccl4.org/) is an anarchically humourous server which been on the scene the longest. [TELSTAR](https://glasstty.com/wiki/index.php/The_TELSTAR_Videotex_System) has a BBC Micro/Acorn focus, and [Teefax](https://github.com/peterkvt80/vbit-pi-stream/wiki/Teefax) is a broadcast-oriented teletext service which now has an experimental viewdata presence.
+
+Not all of the other servers fully work with the Next client yet, but we are actively working on ironing out the niggles.
+
+You can add servers to the Next client by [editing](FAQ#how-do-i-edit-the-list-of-servers-in-nxtel) the `NXtel.cfg` file.
 
 ### How do I edit the list of servers in NXtel?
+The `NXtel.cfg` file always exists on the Next SD card, in the same directory that `NXtel.nex` resides. If it is missing, a new one will be created next time you run Nxtel.
+
+Mount the SD card on your PC, and open this file in your favourite text editor. NXtel doesn't mind what line-endings are used in the file, so feel free to do this on Windows, Max OS, linux, or even the Next itself (if you have a native text editor!).
+
+Copy an existing line, and change the URL number, description, hostname and port to the server's details. A maximum of 8 server entries are currently supported, and the URL numbers must run consecutively starting with 1. For example:
+
+`URL7=My New Server,"TCP","my.hostname.co.uk",1234`
 
 ### What is telesoftware?
+[Telesoftware](https://en.wikipedia.org/wiki/Telesoftware) is a means of transmitting software (games, utilities and other programs) via TV channels, dial-up connections or over the internet, usually using [teletext](https://en.wikipedia.org/wiki/Teletext)-based computer systems. 
+
+It was pioneered in the UK during the 1970s and 1980s, and became popular (although still somewhat niche) due to the success of the [BBC Computer Literacy Project](http://www.naec.org.uk/organisations/bbc-computer-literacy-project/towards-computer-literacy-the-bbc-computer-literacy-project-1979-1983), and the incorporation of a [teletext chip](https://en.wikipedia.org/wiki/Mullard_SAA5050) in the Project's flagship [BBC Micro](https://en.wikipedia.org/wiki/BBC_Micro) home computer.
 
 ### How do I download telesoftware?
 
