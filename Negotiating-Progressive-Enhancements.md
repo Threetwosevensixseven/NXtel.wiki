@@ -47,7 +47,7 @@ The `NEW-ENVIRON` telnet option is used to transmit arbitrary key/value data pai
 * If a variable or a value contains an `ESC`, it must be sent as `ESC ESC`.  
 
 ## Progressive Enhancement Commands
-The following `NEW-ENVIRON` `USERVAR` variables are used to negotiate progressive enhancements:
+The following `NEW-ENVIRON` `USERVAR` variables are used as progressive enhancement negotiation commands:
 
 | Variable | Sent By Server | Sent By Client | Description                                                 |  
 | -------- |:--------------:|:--------------:|  ---------------------------------------------------------- |  
