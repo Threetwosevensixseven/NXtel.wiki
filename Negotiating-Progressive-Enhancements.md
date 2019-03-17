@@ -1,6 +1,6 @@
 ## Introduction
 
-In its initial form, the _NXtel_ server uses a standard legacy [Prestel](https://en.wikipedia.org/wiki/Prestel) protocol, suitable for connecting to with legacy modems running at 9600 [baud](https://en.wikipedia.org/wiki/Baud) or even lower. 
+In its initial form, the _NXtel_ server uses a standard legacy [Prestel](https://en.wikipedia.org/wiki/Prestel) protocol, suitable for connecting to with legacy videotex programs, and modems running at 2400 [baud](https://en.wikipedia.org/wiki/Baud).
 
 However, some clients (including the _NXtel_ Next client) may support more advanced features. This support is established with the server using the [telnet option negotiation](http://mud-dev.wikidot.com/telnet:negotiation) protocol, using out-of-band messaging. The benefit of using this protocol is that non-enhanced/legacy clients and servers still behave as expected if negotiations fail.
 
@@ -53,7 +53,7 @@ Client: IAC DO SUPPRESS-GO-AHEAD ; Tell server not to throttle replies for legac
 Client: IAC DO NEW-ENVIRON ; Express willingness to receive vars from server  
 Client: IAC WILL NEW-ENVIRON ; Express willingness to send vars to server
 ```
-Server may ignore `SUPPRESS-GO-AHEAD`, or choose to continue to throttle replies. Conversely, if the client doesn't send `SUPPRESS-GO-AHEAD`, replies still might not be throttled. Server may choose not reply with `WILL` or `WONT` even if acting on the command. This enhancement is specified in this loose form for TELSTAR compatibility.
+Server may ignore `SUPPRESS-GO-AHEAD`, or choose to continue to throttle replies. Conversely, if the client doesn't send `SUPPRESS-GO-AHEAD`, replies still might not be throttled. Server may choose not reply with `WILL` or `WONT` even if acting on the command. This enhancement is specified in this loose form for [TELSTAR](https://glasstty.com/wiki/index.php/The_TELSTAR_Videotex_System) compatibility.
 
 In reply:  
 ```
