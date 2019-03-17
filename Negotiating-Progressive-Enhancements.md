@@ -10,9 +10,9 @@ Server: IAC WILL NEW-ENVIRON ; Confirm willingness to send vars to client
 Server: IAC DO NEW-ENVIRON ; Confirm willingness to receive vars from client  
 Server: IAC SB NEW-ENVIRON SEND USERVAR IAC SE ; Request all uservars from client  
 ```
-If server sends `WONT` instead of `WILL` or doesn't reply, client must send no further NEW-ENVIRON requests for variables. 
+If server sends `WONT` instead of `WILL` or fails to reply, client must send no further `NEW-ENVIRON` requests for variables. 
 
-If server sends `DONT` instead of `DO` or doesn't reply, client must send no further NEW-ENVIRON variables.
+If server sends `DONT` instead of `DO` or faily to reply, client must send no further` NEW-ENVIRON` variables.
 
 In reply:  
 ```
