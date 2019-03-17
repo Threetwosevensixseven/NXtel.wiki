@@ -4,7 +4,7 @@ Client: IAC DO SUPPRESS-GO-AHEAD ; Tell server not to throttle replies for legac
 Client: IAC DO NEW-ENVIRON ; Express willingness to receive vars from server  
 Client: IAC WILL NEW-ENVIRON ; Express willingness to send vars to server
 ```
-Server may ignore `SUPPRESS-GO-AHEAD`, or choose to continue to throttle replies. Conversely, if the client doesn't send `SUPPRESS-GO-AHEAD`, replies still might not be throttled. Server may choose not reply with `WILL` or `WONT`. This enhancement is specified for TELSTAR compatibility.
+Server may ignore `SUPPRESS-GO-AHEAD`, or choose to continue to throttle replies. Conversely, if the client doesn't send `SUPPRESS-GO-AHEAD`, replies still might not be throttled. Server may choose not reply with `WILL` or `WONT`. This enhancement is specified in this loose form for TELSTAR compatibility.
 
 In reply:  
 ```
