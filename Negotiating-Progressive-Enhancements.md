@@ -57,7 +57,7 @@ The following `NEW-ENVIRON` `USERVAR` variables are used as progressive enhancem
 | Year     | Yes            |                | Tells client with RTC where to print year.                  |  
 | DOM      |                | Yes            | Tells server what the local Day Of Month is.                |  
 | DOW      | Yes            |                | Tells client what the Day Of Week is for the requested DOM. |  
-| GUID     | Yes            | Yes            | Used to establish anonymous client ID without storing IPs.  |  
+| GUID     | Yes            | Yes            | Used to establish anonymous client identification without storing IPs.  |  
 
 ## Example of a Successful Negotiation
 
