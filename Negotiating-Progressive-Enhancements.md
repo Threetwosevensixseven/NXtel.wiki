@@ -52,9 +52,9 @@ The following `NEW-ENVIRON` `USERVAR` variables are used as progressive enhancem
 | Variable | Sent By Server | Sent By Client | Description                                                 |  
 | -------- |:--------------:|:--------------:|  ---------------------------------------------------------- |  
 | RTC      |                | Yes            | Enables date/time/year dynamic display from the client's Real Time Clock. |  
-| Date     | Yes            |                | Tells RTC-enabled client where to print date.               |    
-| Time     | Yes            |                | Tells RTC-enabled client where to print time.               |  
-| Year     | Yes            |                | Tells RTC-enabled client where to print year.               |  
+| Date     | Yes            |                | Tells RTC-enabled client where to display date.             |    
+| Time     | Yes            |                | Tells RTC-enabled client where to display time.             |  
+| Year     | Yes            |                | Tells RTC-enabled client where to display year.             |  
 | DOM      |                | Yes            | Tells server what the local Day Of Month is.                |  
 | DOW      | Yes            |                | Tells client what the Day Of Week is for the requested DOM. |  
 | GUID     | Yes            | Yes            | Used to establish persistent anonymous client identification without storing IP addresses on the server. |  
