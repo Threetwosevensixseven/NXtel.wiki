@@ -8,7 +8,7 @@ In reply:
 ```
 Server: IAC WILL NEW-ENVIRON ; Confirm willingness to send vars to client   
 Server: IAC DO NEW-ENVIRON ; Confirm willingness to receive vars from client  
-Server: IAC SB NEW-ENVIRON SEND USERVAR IAC SE ; request all uservars from client  
+Server: IAC SB NEW-ENVIRON SEND USERVAR IAC SE ; Request all uservars from client  
 ```
 
 In reply:  
@@ -16,8 +16,9 @@ In reply:
 Client: IAC SB NEW-ENVIRON SEND USERVAR IAC SE ; request all uservars from server 
 Client: IAC SB NEW-ENVIRON IS  
     USERVAR "RTC" VALUE "1" ; Client has an RTC
-    USERVAR "DOM" VALUE "16" ; Today is 16th day of month  
-    USERVAR "GUID" VALUE "4FE6C154-2025-4E5B-8460-706C85CB7D33" ; Client has this stored GUID
+    USERVAR "DOM" VALUE "16" ; Today is 16th day of month
+    ; Client has this stored GUID  
+    USERVAR "GUID" VALUE "4FE6C154-2025-4E5B-8460-706C85CB7D33" 
 IAC SE  
 ```
 RTC=1 causes server to send `Date`, `Time`, `Year` changes as the page layout requires. All three are in zero-padded `NNN` format, where `NNN` equals `X+(Y*40)` and `X` and `Y` are the zero-based coordinates to display the variable at.
@@ -38,8 +39,9 @@ Server: IAC SB NEW-ENVIRON IS
     USERVAR "Date" VALUE "864" ; Client should display date at coordinates 24,21   
     USERVAR "Time" VALUE "831" ; Display time at 31,20  
     USERVAR "Year" VALUE "875" ; Display year at 35,21 
-    USERVAR "DOW" VALUE "7" ; DOW for DOM 16 is Saturday  
-    USERVAR "GUID" VALUE "98897F57-4815-42D2-BAE5-39950D6A30BB" ; Server hasn't seen client GUID, issues this GUID instead  
+    USERVAR "DOW" VALUE "7" ; DOW for DOM 16 is Saturday 
+    ; Server hasn't seen client GUID, issues this GUID instead   
+    USERVAR "GUID" VALUE "98897F57-4815-42D2-BAE5-39950D6A30BB" 
 IAC SE  
 ```
 
@@ -65,7 +67,7 @@ IAC SE
 ``` 
 Then server sends page.  
 
-Later, server disables date and time:
+Later, server disables `Date` and `Time`:
 ```  
 Server: IAC SB NEW-ENVIRON INFO  
     USERVAR "Date"  
