@@ -12,7 +12,7 @@ Server: IAC SB NEW-ENVIRON SEND USERVAR IAC SE ; Request all uservars from clien
 ```
 If server sends `WONT` instead of `WILL` or fails to reply, client must send no further `NEW-ENVIRON` requests for variables. 
 
-If server sends `DONT` instead of `DO` or faily to reply, client must send no further `NEW-ENVIRON` variables.
+If server sends `DONT` instead of `DO` or fails to reply, client must send no further `NEW-ENVIRON` variables.
 
 In reply:  
 ```
