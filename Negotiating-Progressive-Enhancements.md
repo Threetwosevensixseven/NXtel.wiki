@@ -2,7 +2,7 @@
 
 In its initial form, the _NXtel_ server uses a standard legacy [Prestel](https://en.wikipedia.org/wiki/Prestel) protocol, suitable for connecting to with legacy modems running at 9600 [baud](https://en.wikipedia.org/wiki/Baud) or even lower. 
 
-However, the _NXtel_ Next client, and other clients, may support more advanced features. This support is established with the server using the [telnet option negotiation](http://mud-dev.wikidot.com/telnet:negotiation) protocol, using out-of-band messaging. The benefit of using this protocol is that non-enhanced/legacy clients and servers still behave as expected if negotiations fail.
+However, some client (including the _NXtel_ Next client) may support more advanced features. This support is established with the server using the [telnet option negotiation](http://mud-dev.wikidot.com/telnet:negotiation) protocol, using out-of-band messaging. The benefit of using this protocol is that non-enhanced/legacy clients and servers still behave as expected if negotiations fail.
 
 ## Negotiation Commands
 
