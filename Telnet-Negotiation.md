@@ -21,7 +21,7 @@ Client: IAC SB NEW-ENVIRON IS
     USERVAR "GUID" VALUE "4FE6C154-2025-4E5B-8460-706C85CB7D33" 
 IAC SE  
 ```
-RTC=1 causes server to send `Date`, `Time`, `Year` changes as the page layout requires. All three are in zero-padded `NNN` format, where `NNN` equals `X+(Y*40)` and `X` and `Y` are the zero-based coordinates to display the variable at.
+`RTC=1` causes server to send `Date`, `Time`, `Year` changes as the page layout requires. All three are in zero-padded `NNN` format, where `NNN` equals `X+(Y*40)` and `X` and `Y` are the zero-based coordinates to display the variable at.
   
 Client is expected to display Date in `ddd dd MM` format, Time in `HH:mm:ss` format, and year in `yyyy` format. Format variations can be made by the client provided the widths remain the same, with space padding if necessary.  
 
