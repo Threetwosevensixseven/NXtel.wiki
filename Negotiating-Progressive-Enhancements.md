@@ -61,9 +61,9 @@ If the client confirms the server `GUID`, server may mark it as used, which may 
 Later, server repositions `Date` and `Time`, and disables `Year`:
 ```
 Server: IAC SB NEW-ENVIRON INFO   
-    USERVAR "Date" VALUE "008"  
-    USERVAR "Time" VALUE "033"   
-    USERVAR "Year"  
+    USERVAR "Date" VALUE "008" ; Display date at 0,8  
+    USERVAR "Time" VALUE "033" ; Display time at 33,0  
+    USERVAR "Year" ; Stop displaying year until further notice  
 IAC SE 
 ``` 
 Then server sends page.  
@@ -71,8 +71,8 @@ Then server sends page.
 Later, server disables `Date` and `Time`:
 ```  
 Server: IAC SB NEW-ENVIRON INFO  
-    USERVAR "Date"  
-    USERVAR "Time"  
+    USERVAR "Date" ; Stop displaying date until further notice   
+    USERVAR "Time" ; Stop displaying time until further notice    
 IAC SE  
 ```
 Then server sends page.
