@@ -50,7 +50,7 @@ The `NEW-ENVIRON` telnet option is used to transmit arbitrary key/value data pai
 The following `NEW-ENVIRON` `USERVAR` variables are used to negotiate progressive enhancements:
 
 | Variable | Sent By Server | Sent By Client | Description                                                 |  
-| -------- | -------------- | -------------- |  ---------------------------------------------------------- |  
+| -------- |:--------------:|:--------------:|  ---------------------------------------------------------- |  
 | RTC      |                | Yes            | Enables date/time/year dynamic display.                     |  
 | Date     | Yes            |                | Tells client with RTC where to print date.                  |    
 | Time     | Yes            |                | Tells client with RTC where to print time.                  |  
