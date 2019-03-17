@@ -1,3 +1,4 @@
+```
 ; Upon initial connection:  
 Client: IAC DO NEW-ENVIRON (Express willingness to receive vars from server)  
 Client: IAC WILL NEW-ENVIRON (Express willingness to send vars to server)
@@ -12,6 +13,7 @@ Client: IAC SB NEW-ENVIRON SEND USERVAR IAC SE (request all uservars from server
 Client: IAC SB NEW-ENVIRON IS  
     USERVAR "RTC" VALUE "1"  
     USERVAR "DOM" VALUE "16"   
+    USERVAR "GUID" VALUE "4FE6C154-2025-4E5B-8460-706C85CB7D33"  
 IAC SE  
 ; RTC=1 causes server to send Date, Time, Year changes as the page layout requires. All three are in zero-padded “NNN” format, where NNN equals X+(Y*40) and X and Y are the zero-based coordinates to display the variable at.  
 ; Client is expected to display Date in “ddd dd MM”format, Time in “HH:mm:ss” format, and year in “yyyy” format. Format variations can be made by the client provided the widths remain the same, with space padding if necessary.  
@@ -24,9 +26,15 @@ Server: IAC SB NEW-ENVIRON IS
     USERVAR "Date" VALUE "864"   
     USERVAR "Time" VALUE "831"   
     USERVAR "Year" VALUE "875"  
-    USERVAR "DOW" VALUE "7"   
+    USERVAR "DOW" VALUE "7"  
+    USERVAR "GUID" VALUE "98897F57-4815-42D2-BAE5-39950D6A30BB"  
 IAC SE  
 ;Then send Welcome page  
+
+; In reply:
+Client: IAC SB NEW-ENVIRON IS  
+    USERVAR "GUID" VALUE "4FE6C154-2025-4E5B-8460-706C85CB7D33"  
+IAC SE  
 
 ; Later, reposition date and time and disable year  
 Server: IAC SB NEW-ENVIRON INFO   
@@ -42,3 +50,4 @@ Server: IAC SB NEW-ENVIRON INFO
     USERVAR "Time"  
 IAC SE  
 ; Then send page  
+```
