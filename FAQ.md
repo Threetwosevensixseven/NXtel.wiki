@@ -25,7 +25,7 @@ Watch for an article explaining how to run NXtel inside Zeus soon.
 NXtel requires the Next core to be version 2.00.26 or higher. The loader will tell you if your core is too old. To update the core, follow the update instructions at the [Latest Distro](https://www.specnext.com/latestdistro/) page.
 
 ### Why does my NXtel crash during loading, or refuse to load?
-NXtel requires a recent copy of the `.nexload` dot command to run. If NXtel doesn't run on your machine, copy [this](https://gitlab.com/thesmog358/tbblue/raw/master/dot/NEXLOAD?inline=false) file below to the `c:/DOT` directory, then try to run NXtel again.
+NXtel requires a recent copy of the `.nexload` dot command to run. If NXtel doesn't run on your machine, copy [this](https://gitlab.com/thesmog358/tbblue/raw/master/dot/NEXLOAD?inline=false) file to the `c:/DOT` directory, then try to run NXtel again.
 
 ### Why does NXtel sometimes freeze up?
 If you have a Real Time Clock (RTC) fitted to your Next, NXtel also requires a recent copy of `RTC.SYS`. Copy [this](https://gitlab.com/thesmog358/tbblue/raw/master/nextzxos/RTC.SYS?inline=false) file to the `c:/NextZXOS` directory, then try to run NXtel again.
