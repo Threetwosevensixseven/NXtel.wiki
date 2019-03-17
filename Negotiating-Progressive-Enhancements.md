@@ -22,7 +22,7 @@ Telnet option negotiation is specified fully in [RFC 855](http://www.faqs.org/rf
 | SEND	|1      | Sub-negotiation SEND command.              |
 
 ## NEW-ENVIRON Option
-The `NEW-ENVIRON` telnet option is used to transmit arbitrary key/values data pairs. _NXtel_-compatible clients and servers use this to negotiation progressive enhancements. 
+The `NEW-ENVIRON` telnet option is used to transmit arbitrary key/values data pairs. _NXtel_-compatible clients and servers use this option to negotiate progressive enhancements. 
 
 `NEW-ENVIRON` is specified fully in [RFC 1572](http://www.faqs.org/rfcs/rfc1572.html). For convenience, the option tokens described in the rest of this document are summarised here:
 
