@@ -50,7 +50,8 @@ Then server sends Welcome page.
 In reply:
 ```
 Client: IAC SB NEW-ENVIRON IS  
-    USERVAR "GUID" VALUE "98897F57-4815-42D2-BAE5-39950D6A30BB" ; Client confirms newly issued GUID  
+    ; Client confirms newly issued GUID   
+    USERVAR "GUID" VALUE "98897F57-4815-42D2-BAE5-39950D6A30BB"  
 IAC SE  
 ```
 If the client fails to confirm issued `GUID`, or confirms a different one, server may later prune the issued `GUID`.
