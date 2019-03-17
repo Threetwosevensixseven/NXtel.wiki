@@ -1,4 +1,4 @@
-Upon initial connection:  
+Upon initial connection, server will never initiate IAC negotiation. Client may send this:  
 ```
 Client: IAC DO NEW-ENVIRON ; Express willingness to receive vars from server  
 Client: IAC WILL NEW-ENVIRON ; Express willingness to send vars to server
