@@ -21,11 +21,10 @@ Telnet option negotiation is specified in [RFC 855](http://www.faqs.org/rfcs/rfc
 | IS	|0      | Sub-negotiation IS command.                |	
 | SEND	|1      | Sub-negotiation SEND command.              |
 
-## `NEW-ENVIRON` Option
+## NEW-ENVIRON Option
 The `NEW-ENVIRON` telnet option is used to transmit arbitrary key/values data pairs. _NXtel_-compatible clients and servers use this to negotiation progressive enhancements. 
 
 `NEW-ENVIRON` is specified in [RFC 1572](http://www.faqs.org/rfcs/rfc1572.html). For convenience, the option tokens described in the rest of this document are summarised here:
-
 
 | Token       |	Value |	Description	              |
 | ----------- |	-----:|	----------------------------- |
@@ -38,7 +37,7 @@ The `NEW-ENVIRON` telnet option is used to transmit arbitrary key/values data pa
 | ESC	      |     2 | NEW-ENVIRON command.	      |
 | USERVAR     |     3 | NEW-ENVIRON command.          |
 
-* If an` IAC` is contained between the `IS` and the `IAC SE`, it must be sent as `IAC IAC`.   
+* If an `IAC` is contained between the `IS` and the `IAC SE`, it must be sent as `IAC IAC`.   
 * If a variable or a value contains a `VAR`, it must be sent as `ESC VAR`.    
 * If a variable or a value contains a `USERVAR`, it must be sent as `ESC USERVAR`.    
 * If a variable or a value contains a `VALUE`, it must be sent as `ESC VALUE`.    
@@ -46,7 +45,9 @@ The `NEW-ENVIRON` telnet option is used to transmit arbitrary key/values data pa
 
 ## Example of a Successful Negotiation
 
-Upon initial connection, server will never initiate telnet protocols. Client may send this:  
+Upon initial connection, the server will never talk telnet protocol or initiate progressive enhancement negotation. 
+
+To initiate, the client may send this:  
 ```
 Client: IAC DO SUPPRESS-GO-AHEAD ; Tell server not to throttle replies for legacy modems
 Client: IAC DO NEW-ENVIRON ; Express willingness to receive vars from server  
