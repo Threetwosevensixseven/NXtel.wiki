@@ -23,7 +23,7 @@ IAC SE
 ```
 `RTC=1` causes server to send `Date`, `Time`, `Year` changes as the page layout requires. All three are in zero-padded `NNN` format, where `NNN` equals `X+(Y*40)` and `X` and `Y` are the zero-based coordinates to display the variable at.
   
-Client is expected to display `Date` in `ddd dd MMM` format, `Time` in `HH:mm:ss` format, and `Year` in `yyyy` format. Format variations can be made by the client provided the widths remain the same, with space padding if necessary.  
+Client is expected to display `Date` in `ddd dd MMM` format, `Time` in `HH:mm:ss` format, and `Year` in `yyyy` format. Format variations may be made by the client provided the widths remain the same, with space padding if necessary.  
 
 Server will no longer pre-populate `Date`, `Time` or `Year` with server timezone values until `RTC=0` is sent by the client.  
 
