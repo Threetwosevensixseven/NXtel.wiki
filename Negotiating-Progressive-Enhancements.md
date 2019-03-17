@@ -130,7 +130,7 @@ If the client confirms the server `GUID`, server may mark it as used, which may 
 
 After waiting for a short timeout in which no further client IAC commands are received, the server sends the Welcome page (which includes date, time and year).
 
-Norml non-enhanced communications proceed from here. The server will way for keystrokes from the client, match them to routes from the current page, and send a new page when there is a match.
+Norml non-enhanced communications proceed from here. The server will wait for keystrokes from the client, match them to routes from the current page, and send a new page when there is a match.
 
 Later, server repositions `Date` and `Time`, and disables `Year`:
 ```
