@@ -1,53 +1,75 @@
+Upon initial connection:  
 ```
-; Upon initial connection:  
-Client: IAC DO NEW-ENVIRON (Express willingness to receive vars from server)  
-Client: IAC WILL NEW-ENVIRON (Express willingness to send vars to server)
+Client: IAC DO NEW-ENVIRON ; Express willingness to receive vars from server  
+Client: IAC WILL NEW-ENVIRON ; Express willingness to send vars to server
+```
 
-; In reply:  
-Server: IAC WILL NEW-ENVIRON (Confirm willingness to send vars to client)   
-Server: IAC DO NEW-ENVIRON (Confirm willingness to receive vars from client)  
-Server: IAC SB NEW-ENVIRON SEND USERVAR IAC SE (request all uservars from client)  
+In reply:  
+```
+Server: IAC WILL NEW-ENVIRON ; Confirm willingness to send vars to client   
+Server: IAC DO NEW-ENVIRON ; Confirm willingness to receive vars from client  
+Server: IAC SB NEW-ENVIRON SEND USERVAR IAC SE ; request all uservars from client  
+```
 
-; In reply:  
-Client: IAC SB NEW-ENVIRON SEND USERVAR IAC SE (request all uservars from server)  
+In reply:  
+```
+Client: IAC SB NEW-ENVIRON SEND USERVAR IAC SE ; request all uservars from server 
 Client: IAC SB NEW-ENVIRON IS  
-    USERVAR "RTC" VALUE "1"  
-    USERVAR "DOM" VALUE "16"   
-    USERVAR "GUID" VALUE "4FE6C154-2025-4E5B-8460-706C85CB7D33"  
+    USERVAR "RTC" VALUE "1" ; Client has an RTC
+    USERVAR "DOM" VALUE "16" ; Today is 16th day of month  
+    USERVAR "GUID" VALUE "4FE6C154-2025-4E5B-8460-706C85CB7D33" ; Client has this stored GUID
 IAC SE  
-; RTC=1 causes server to send Date, Time, Year changes as the page layout requires. All three are in zero-padded “NNN” format, where NNN equals X+(Y*40) and X and Y are the zero-based coordinates to display the variable at.  
-; Client is expected to display Date in “ddd dd MM”format, Time in “HH:mm:ss” format, and year in “yyyy” format. Format variations can be made by the client provided the widths remain the same, with space padding if necessary.  
-: Server will no longer pre-populate Date, Time or Year with server timezone values until RTC=0 is sent by the client.  
-; When server sends Date, Time or Year with no VALUE, client is expected to suppress display until a VALUE is later sent.  
-; DOM (day of month in “NN” format) causes server to immediately send the corresponding DOW (day of week Sun=“0”..Sat=“6”). If close to midnight in the client timezone, the client must adjust DOW based on the timestamp when DOM was sent. If server and client are more than 1 day apart, client may make best guess or suppress DOW display.  
+```
+RTC=1 causes server to send `Date`, `Time`, `Year` changes as the page layout requires. All three are in zero-padded `NNN` format, where `NNN` equals `X+(Y*40)` and `X` and `Y` are the zero-based coordinates to display the variable at.
+  
+Client is expected to display Date in `ddd dd MM` format, Time in `HH:mm:ss` format, and year in `yyyy` format. Format variations can be made by the client provided the widths remain the same, with space padding if necessary.  
 
-; In reply, before Welcome page  
+Server will no longer pre-populate `Date`, `Time` or `Year` with server timezone values until `RTC=0` is sent by the client.  
+
+When server sends `Date`, `Time` or `Year` with no `VALUE`, client is expected to suppress display until a `VALUE` is later sent.
+  
+`DOM` (day of month in `NN` format) causes server to immediately send the corresponding `DOW` (day of week Sun=`0`..Sat=`6`). If close to midnight in the client timezone, the client must adjust `DOW` based on the timestamp when DOM was sent. If server and client are more than 1 day apart, client may make best guess or suppress `DOW` display.  
+
+Client sends the stored `GUID` it has for this server (if it has one).
+
+In reply, before Welcome page:  
+```
 Server: IAC SB NEW-ENVIRON IS   
-    USERVAR "Date" VALUE "864"   
-    USERVAR "Time" VALUE "831"   
-    USERVAR "Year" VALUE "875"  
-    USERVAR "DOW" VALUE "7"  
-    USERVAR "GUID" VALUE "98897F57-4815-42D2-BAE5-39950D6A30BB"  
+    USERVAR "Date" VALUE "864" ; Client should display date at coordinates 24,21   
+    USERVAR "Time" VALUE "831" ; Display time at 31,20  
+    USERVAR "Year" VALUE "875" ; Display year at 35,21 
+    USERVAR "DOW" VALUE "7" ; DOW for DOM 16 is Saturday  
+    USERVAR "GUID" VALUE "98897F57-4815-42D2-BAE5-39950D6A30BB" ; Server hasn't seen client GUID, issues this GUID instead  
 IAC SE  
-;Then send Welcome page  
+```
 
-; In reply:
+Then server sends Welcome page.  
+
+In reply:
+```
 Client: IAC SB NEW-ENVIRON IS  
-    USERVAR "GUID" VALUE "4FE6C154-2025-4E5B-8460-706C85CB7D33"  
+    USERVAR "GUID" VALUE "98897F57-4815-42D2-BAE5-39950D6A30BB" ; Client confirms newly issued GUID  
 IAC SE  
+```
+If the client fails to confirm issued `GUID`, or confirms a different one, server may later prune the issued `GUID`.
 
-; Later, reposition date and time and disable year  
+If the client confirms the server `GUID`, server may mark it as used, which may prevent later pruning.
+
+Later, server repositions `Date` and `Time`, and disables `Year`:
+```
 Server: IAC SB NEW-ENVIRON INFO   
     USERVAR "Date" VALUE "008"  
     USERVAR "Time" VALUE "033"   
     USERVAR "Year"  
-IAC SE  
-; Then send page  
+IAC SE 
+``` 
+Then server sends page.  
 
-; Later, disable date and time  
+Later, server disables date and time:
+```  
 Server: IAC SB NEW-ENVIRON INFO  
     USERVAR "Date"  
     USERVAR "Time"  
 IAC SE  
-; Then send page  
 ```
+Then server sends page.
