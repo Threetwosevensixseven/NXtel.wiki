@@ -90,7 +90,7 @@ When server sends `Date`, `Time` or `Year` with no `VALUE`, client is expected t
   
 `DOM` (day of month in `NN` format) causes server to immediately send the corresponding `DOW` (day of week Sun=`0`..Sat=`6`). If close to midnight in the client timezone, the client must adjust `DOW` based on the timestamp when DOM was sent. If server and client are more than 1 day apart, client may make best guess or suppress `DOW` display.  
 
-Client sends the stored `GUID` it has for this server (if it has one).
+Client sends the stored `GUID` it has for this server (if it has one). Note that clients are never expected to generated GUIDs, this is always done by the server. The client may choose to store GUIDs sent by the server, or ignore them completely.
 
 In reply, before Welcome page:  
 ```
