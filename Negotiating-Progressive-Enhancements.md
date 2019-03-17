@@ -21,7 +21,7 @@ Telnet option negotiation is specified fully in [RFC 855](http://www.faqs.org/rf
 | IS	|0      | Sub-negotiation IS command.                |	
 | SEND	|1      | Sub-negotiation SEND command.              |
 
-Note that, unlike the 7-bit videotex protocol which escapes and encodes bytes larger than 127, telnet commands, options and subcommands are always sent as 8-bit values. However, telnet subcommands are separately escaped as described [below](#user-content-subcommand-escaping). 
+Note that, unlike the 7-bit videotex protocol which escapes and encodes bytes larger than 127, telnet commands, options and subcommands are always sent as 8-bit values. However, telnet subcommands are [separately escaped](#user-content-subcommand-escaping). 
 
 ## NEW-ENVIRON Option
 The `NEW-ENVIRON` telnet option is used to transmit arbitrary key/values data pairs. _NXtel_-compatible clients and servers use this option to negotiate progressive enhancements. 
