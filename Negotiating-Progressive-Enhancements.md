@@ -51,7 +51,7 @@ The following `NEW-ENVIRON` `USERVAR` variables are used as progressive enhancem
 
 | Variable | Sent By Server | Sent By Client | Description                                                 |  
 | -------- |:--------------:|:--------------:|  ---------------------------------------------------------- |  
-| RTC      |                | Yes            | Enables date/time/year dynamic display.                     |  
+| RTC      |                | Yes            | Enables date/time/year dynamic display from the client's Real Time Clock. |  
 | Date     | Yes            |                | Tells RTC-enabled client where to print date.               |    
 | Time     | Yes            |                | Tells RTC-enabled client where to print time.               |  
 | Year     | Yes            |                | Tells RTC-enabled client where to print year.               |  
