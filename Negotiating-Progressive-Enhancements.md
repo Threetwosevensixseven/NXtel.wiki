@@ -46,6 +46,19 @@ The `NEW-ENVIRON` telnet option is used to transmit arbitrary key/value data pai
 * If a variable or a value contains a `VALUE`, it must be sent as `ESC VALUE`.    
 * If a variable or a value contains an `ESC`, it must be sent as `ESC ESC`.  
 
+## Progressive Enhancement Commands
+The following `NEW-ENVIRON` `USERVAR` variables are used to negotiate progressive enhancements:
+
+| Variable | Sent By Server | Sent By Client | Description                                                 |  
+| -------- | -------------- | -------------- |  ---------------------------------------------------------- |  
+| RTC      |                | Yes            | Enables date/time/year dynamic display.                     |  
+| Date     | Yes            |                | Tells client with RTC where to print date.                  |    
+| Time     | Yes            |                | Tells client with RTC where to print time.                  |  
+| Year     | Yes            |                | Tells client with RTC where to print year.                  |  
+| DOM      |                | Yes            | Tells server what the local Day Of Month is.                |  
+| DOW      | Yes            |                | Tells client what the Day Of Week is for the requested DOM. |  
+| GUID     | Yes            | Yes            | Used to establish anonymous client ID without storing IPs.  |  
+
 ## Example of a Successful Negotiation
 
 Upon initial connection, the server will never talk telnet protocol or initiate progressive enhancement negotation. 
