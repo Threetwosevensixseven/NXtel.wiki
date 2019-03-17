@@ -117,8 +117,6 @@ Server: IAC SB NEW-ENVIRON IS
 IAC SE  
 ```
 
-Then server sends Welcome page.  
-
 In reply:
 ```
 Client: IAC SB NEW-ENVIRON IS  
@@ -129,6 +127,10 @@ IAC SE
 If the client fails to confirm issued `GUID`, or confirms a different one, server may later prune the issued `GUID`.
 
 If the client confirms the server `GUID`, server may mark it as used, which may prevent later pruning.
+
+After waiting for a short timeout in which no further client IAC commands are received, the server sends the Welcome page (which includes date, time and year).
+
+Norml non-enhanced communications proceed from here. The server will way for keystrokes from the client, match them to routes from the current page, and send a new page when there is a match.
 
 Later, server repositions `Date` and `Time`, and disables `Year`:
 ```
