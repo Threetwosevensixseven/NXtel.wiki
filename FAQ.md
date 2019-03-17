@@ -38,7 +38,7 @@ _WENDY_ is the main live server, where all the interesting content is. This is w
 _TEST_ is where we try out and test new features, without breaking the main live server. Sometimes you might need an experimental test version of the NXtel client to connect to this, which you can find [here](https://github.com/Threetwosevensixseven/NXtel/raw/master/bin/NXtel.nex). 
 
 ### How do I connect to other servers?
-There are a few other viewdata servers, maintained by enthusiastic retro communities. [Tetrachloromethane](http://www.ccl4.org/) is an anarchically humourous server which been on the scene the longest. [TELSTAR](https://glasstty.com/wiki/index.php/The_TELSTAR_Videotex_System) has a BBC Micro/Acorn focus, and [Teefax](https://github.com/peterkvt80/vbit-pi-stream/wiki/Teefax) is a broadcast-oriented teletext service which now has an experimental viewdata presence.
+There are a few other viewdata servers, maintained by enthusiastic retro communities. [Tetrachloromethane](http://www.ccl4.org/) is an anarchically humourous server which been on the scene the longest. [TELSTAR](https://glasstty.com/wiki/index.php/The_TELSTAR_Videotex_System) has a BBC Micro/Acorn focus, and [Teefax](https://github.com/peterkvt80/vbit-pi-stream/wiki/Teefax) is an established broadcast-oriented teletext service which now also has an experimental viewdata presence.
 
 Not all of the other servers fully work with the Next client yet, but we are actively working on ironing out the niggles.
 
