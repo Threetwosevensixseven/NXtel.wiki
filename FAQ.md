@@ -1,22 +1,22 @@
 ## NXtel Questions
 
-<details><summary><b>What is NXtel?</b></summary><br/>
+<details><summary name="WhatIsNXtel"><b>What is NXtel?</b></summary><br/>
 NXtel is a complete viewdata BBS system using teletext graphics, designed to be used by modern, retro and mobile devices. We provide a dedicated client for the <a href="https://www.specnext.com/about/">ZX Spectrum Next</a>, a server, and a page manager for creating and editing content.</details>
 
-<details><summary><b>How do I use NXtel with a ZX Spectrum Next?</b></summary><br/>
+<details><summary name="NXtelWith"><b>How do I use NXtel with a ZX Spectrum Next?</b></summary><br/>
 Follow the installation instructions for the most recent release on the <a href="https://github.com/Threetwosevensixseven/NXtel/releases/latest">NXtel Releases</a>() page.</details>
 
-<details><summary><b>How do I use NXtel without a Spectrum Next?</b></summary><br/>
+<details><summary name="NXtelWithout"><b>How do I use NXtel without a Spectrum Next?</b></summary><br/>
 Right now, the easiest way is to use Richard T Russell's BBC BASIC for SDL2.0 Telstar client, which runs on Windows, Mac OS, linux, android and ioS. Follow the instructions <a href="Using-NXtel-On-Windows,-MacOS,-Linux,-Android-Or-IOS">here</a>.</details>
 
-<details><summary><b>How do I get my ZX Spectrum Next online?</summary><br/>
+<details><summary name="Online"><b>How do I get my ZX Spectrum Next online?</summary><br/>
 You need an <a href="https://en.wikipedia.org/wiki/ESP8266">ESP 8266-01</a> wifi module. If you backed the <i>Spectrum Next Plus</i>, <i>Accelerated</i>, <i>Yours Truly</i> or <i>Ultimate</i> tiers of the <a href="https://www.kickstarter.com/projects/1835143999/zx-spectrum-next">Kickstarter campaign</a>, your Next will be fitted with an ESP module.
 <br /><br />
 Otherwise, you should purchase an ESP 8266-01 module immediately. But don't worry, they're very cheap. If you don't mind waiting for them to be arrive from China, they can be bought <a href="https://www.ebay.co.uk/sch/i.html?_sop=2&LH_BIN=1&_from=R40&_sacat=0&_nkw=esp8266+esp01+serial+wifi+wireless+transceiver&_blrs=spell_check">from eBay</a> for less than £1.50, with free shipping. They can also be obtained next-day from <a href="https://www.amazon.co.uk/s/ref=sr_st_price-asc-rank?keywords=ESP8266+ESP-01S+Serial+WIFI+Wireless+Transceiver+Module&fst=as%3Aoff&rh=i%3Aaps%2Ck%3AESP8266+ESP-01S+Serial+WIFI+Wireless+Transceiver+Module%2Cp_76%3A419158031&qid=1551569730&sort=price-asc-rank">Amazon Prime</a>, if you can't wait that long.
 <br /><br />
 If you have a hobbyist mentality, I also recommend you buy an <a href="https://www.ebay.co.uk/sch/i.html?_from=R40&_sacat=0&LH_BIN=1&_sop=2&_nkw=esp-01%20usb&rt=nc&LH_PrefLoc=2&_trksid=p2045573.m1684">ESP-01 USB adaptor</a>. Although sold as programmer adaptors, these also allow you to use or talk to an ESP-01 directly from your PC, which can be very useful for troubleshooting.</details>
 
-<details><summary><b>Can I run NXtel in an emulator?</summary><br/>
+<details><summary name="Emulator"><b>Can I run NXtel in an emulator?</summary><br/>
 Right now, neither the <a href="https://github.com/chernandezba/zesarux">ZEsarUX<a/> nor <a href="http://dailly.blogspot.com/2019/02/cspect-223.html">CSpect</a> emulators support emulation of the ESP-01 wifi module. However, recent versions of the <a href="http://www.desdes.com/products/oldfiles/">Zeus</a> development emulator will talk to a physical ESP plugged into a USB support. A monochrome version of NXtel will run inside Zeus, and in fact this is how NXtel is primarily developed. 
 <br /><br />
 Watch for an article explaining how to run NXtel inside Zeus soon.</details>
