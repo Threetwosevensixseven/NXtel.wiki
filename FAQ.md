@@ -59,7 +59,7 @@ Copy an existing line, and change the URL number, description, hostname and port
 It was pioneered in the UK during the 1970s and 1980s, and became popular (although still somewhat niche) due to the success of the [BBC Computer Literacy Project](http://www.naec.org.uk/organisations/bbc-computer-literacy-project/towards-computer-literacy-the-bbc-computer-literacy-project-1979-1983), and the incorporation of a [teletext chip](https://en.wikipedia.org/wiki/Mullard_SAA5050) in the Project's flagship [BBC Micro](https://en.wikipedia.org/wiki/BBC_Micro) home computer.
 
 ### How do I download telesoftware?
-Connect to the _WENDY_ server and navigate to page *8000#. Use the menu on that index page to select the correct section (Next, Spectrum, etc). Select the menu number for the software item you want to download. The first frame displayed (the one ending with `a`) is a descriptive summary of the software. Type ENTER. The next page is the telesoftware header. It will say `Press DOWNLOAD key to start` at the bottom of the screen. It also contains the filename at the top of the screen. You will need this info later.
+Connect to the _WENDY_ server and navigate to page `*8000#`. Use the menu on that index page to select the desired section (Next, Spectrum, etc). Select the menu number for the software item you want to download. The first frame displayed (the one ending with `a`) is a descriptive summary of the software. Press the `ENTER` key. The next page is the telesoftware header. It will say `Press DOWNLOAD key to start` at the bottom of the screen. It also contains the filename at the top of the screen. You will need this info later.
 
 If you are using the Next client, press the `SymbolShift+D` keys (`Ctrl+D` keys on a ps/2 keyboard). 
 
@@ -69,7 +69,7 @@ Wait while the software is downloaded. A progress bar and percentage will be dis
 
 If you are using the Next client, reboot the Next and locate the file in the NextZXOS browser to launch it. 
 
-If you are using the BBC BASIC SDL2.0 client and the file can be automatically launched (BBC BASIC programs only), you will be asked whether you want to run the program. Press the Y key.
+If you are using the BBC BASIC SDL2.0 client and the file can be automatically launched (BBC BASIC programs only), you will be asked whether you want to run the program. Press the `Y` key.
 
 Soon, the Next client will support launching the downloaded file directly from NXtel!
 
