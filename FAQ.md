@@ -67,7 +67,7 @@ If you are using the [BBC BASIC SDL2.0 client](#how-do-i-use-nxtel-without-a-spe
 
 Wait while the software is downloaded. A progress bar and percentage will be displayed at the bottom of the screen, each time a new frame is downloaded. Download will stop when the last frame is downloaded (usually a partial frame).
 
-If you are using the Next client, reboot the Next and locate the file in the NextZXOS browser to launch it. 
+If you are using the Next client, reboot the Next with the `F4` function key (or `MF+4` keys on a Next or rubber keyboard), and locate the file in the NextZXOS browser to launch it. 
 
 If you are using the BBC BASIC SDL2.0 client and the file can be automatically launched (BBC BASIC programs only), you will be asked whether you want to run the program. Press the `Y` key.
 
