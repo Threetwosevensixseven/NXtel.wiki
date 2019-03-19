@@ -5,7 +5,7 @@ To address this, [Crem](http://www.desdes.com/) has generously added NextUART su
 ## Setting Up
 Download the test version of _Zeus_ from [here](http://www.desdes.com/products/oldfiles/zeustest.exe). This version of _Zeus_ is experimental, and has the latest features that the last public release doesn't yet have.
 
-Copy this file into a directory, anywhere you like on your hard drive. It works better if this directory is not inside `C:/Program Files` or `C:/Program Files (x86)`.
+Copy this file into a directory, anywhere you like on your hard drive. It works better if this directory is **not** inside `C:\Program Files` or `C:\Program Files (x86)`.
 
 Clone the NXtel github repository. Using Git clients is beyond the scope of this turotorial, but you may use [Git for Windows](https://git-scm.com/downloads), or a third-party [GUI client](https://git-scm.com/download/gui/windows). Alternatively, you can go to the [NXtel GitHub homepage](https://github.com/Threetwosevensixseven/NXtel), click the `Clone or Download` button, click the `Download ZIP` button, and unzip the downloaded zip file into a directory of your choice. Whichever way, we will refer to this as the _Project Directory_ throughout the rest of this tutorial.
 
