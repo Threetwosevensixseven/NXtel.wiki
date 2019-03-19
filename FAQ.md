@@ -85,7 +85,7 @@ However, the Next Z80N CPU is fast enough (at nearly 14MHz) to hash passwords us
 Once anonymous or hashed connections are available, we plan to add mailboxes and user messaging features.
 
 ### Is there a version of NXtel for the 48K or 128K ZX Spectrum?
-Not yet. The current Next client uses many Next-specific featured, and we wanted to make something exciting and new for the Next.
+Not yet. The current Next client uses many Next-specific features, and we wanted to make something new and exciting for the launch of the Next.
 
 However, we are planning another version of NXtel that will work with a [WiFi modem](https://www.simulant.uk/shop/retro-vintage-computer-wifi-modem-rs232-serial-hayes-compatible) plugged into the RS-232 port of the ZX Spectrum 128K, +2, +2A and +3 models.
 
