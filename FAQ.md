@@ -45,9 +45,9 @@ Not all of the other servers fully work with the Next client yet, but we are act
 You can add servers to the Next client by [editing](FAQ#how-do-i-edit-the-list-of-servers-in-nxtel) the `NXtel.cfg` file.
 
 ### How do I edit the list of servers in NXtel?
-The `NXtel.cfg` file always exists on the Next SD card, in the same directory that `NXtel.nex` resides. If it is missing, a new one will be created next time you run Nxtel.
+The `NXtel.cfg` file always exists on the Next SD card, in the same directory that `NXtel.nex` resides. If it is missing, a new one will be created next time you run NXtel.
 
-Mount the SD card on your PC, and open this file in your favourite text editor. NXtel doesn't mind what line-endings are used in the file, so feel free to do this on Windows, Max OS, linux, or even the Next itself (if you have a native text editor!).
+Mount the SD card on your PC, and open this file in your favourite text editor. NXtel doesn't mind what line-endings are used in the file, so feel free to do this on Windows, Mac OS, linux, or even the Next itself (if you have a native text editor!).
 
 Copy an existing line, and change the URL number, description, hostname and port to the server's details. A maximum of 8 server entries are currently supported, and the URL numbers must run consecutively starting with 1. For example:
 
