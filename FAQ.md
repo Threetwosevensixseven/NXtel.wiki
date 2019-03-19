@@ -7,7 +7,7 @@ NXtel is a complete viewdata BBS system using teletext graphics, designed to be 
 Follow the installation instructions for the most recent release on the [NXtel Releases](https://github.com/Threetwosevensixseven/NXtel/releases/latest) page.
 
 ### How do I use NXtel without a Spectrum Next?
-Right now, the easiest way it to use Richard T Russell's BBC BASIC for SDL2.0 Telstar client, which runs on Windows, Mac OS, linux, android and ioS. Follow the instructions [here](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-On-Windows,-MacOS,-Linux,-Android-Or-IOS).
+Right now, the easiest way is to use Richard T Russell's BBC BASIC for SDL2.0 Telstar client, which runs on Windows, Mac OS, linux, android and ioS. Follow the instructions [here](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-On-Windows,-MacOS,-Linux,-Android-Or-IOS).
 
 ### How do I get my ZX Spectrum Next online?
 You need an [ESP 8266-01](https://en.wikipedia.org/wiki/ESP8266) wifi module. If you backed the Spectrum Next Plus, Accelerated, Yours Truly or Ultimate tiers of the [Kickstarter campaign](https://www.kickstarter.com/projects/1835143999/zx-spectrum-next), your Next will be fitted with an ESP module.
@@ -25,7 +25,7 @@ Watch for an article explaining how to run NXtel inside Zeus soon.
 NXtel requires the Next core to be version 2.00.26 or higher. The loader will tell you if your core is too old. To update the core, follow the update instructions at the [Latest Distro](https://www.specnext.com/latestdistro/) page.
 
 ### Why does my NXtel crash during loading, or refuse to load?
-NXtel requires a recent copy of the `.nexload` dot command to run. If NXtel doesn't run on your machine, copy [this](https://gitlab.com/thesmog358/tbblue/raw/master/dot/NEXLOAD?inline=false) file below to the `c:/DOT` directory, then try to run NXtel again.
+NXtel requires a recent copy of the `.nexload` dot command to run. If NXtel doesn't run on your machine, copy [this](https://gitlab.com/thesmog358/tbblue/raw/master/dot/NEXLOAD?inline=false) file to the `c:/DOT` directory, then try to run NXtel again.
 
 ### Why does NXtel sometimes freeze up?
 If you have a Real Time Clock (RTC) fitted to your Next, NXtel also requires a recent copy of `RTC.SYS`. Copy [this](https://gitlab.com/thesmog358/tbblue/raw/master/nextzxos/RTC.SYS?inline=false) file to the `c:/NextZXOS` directory, then try to run NXtel again.
@@ -38,7 +38,7 @@ _WENDY_ is the main live server, where all the interesting content is. This is w
 _TEST_ is where we try out and test new features, without breaking the main live server. Sometimes you might need an experimental test version of the NXtel client to connect to this, which you can find [here](https://github.com/Threetwosevensixseven/NXtel/raw/master/bin/NXtel.nex). 
 
 ### How do I connect to other servers?
-There are a few other viewdata servers, maintained by enthusiastic retro communities. [Tetrachloromethane](http://www.ccl4.org/) is an anarchically humourous server which been on the scene the longest. [TELSTAR](https://glasstty.com/wiki/index.php/The_TELSTAR_Videotex_System) has a BBC Micro/Acorn focus, and [Teefax](https://github.com/peterkvt80/vbit-pi-stream/wiki/Teefax) is a broadcast-oriented teletext service which now has an experimental viewdata presence.
+There are a few other viewdata servers, maintained by enthusiastic retro communities. [Tetrachloromethane](http://www.ccl4.org/) is an anarchically humourous server which been on the scene the longest. [TELSTAR](https://glasstty.com/wiki/index.php/The_TELSTAR_Videotex_System) has a BBC Micro/Acorn focus, and [Teefax](https://github.com/peterkvt80/vbit-pi-stream/wiki/Teefax) is an established broadcast-oriented teletext service which now also has an experimental viewdata presence.
 
 Not all of the other servers fully work with the Next client yet, but we are actively working on ironing out the niggles.
 
