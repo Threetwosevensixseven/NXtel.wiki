@@ -3,17 +3,14 @@
 <div><details><summary name="WhatIsNXtel"><b>What is NXtel?</b></summary><br/>
 NXtel is a complete viewdata BBS system using teletext graphics, designed to be used by modern, retro and mobile devices. We provide a dedicated client for the <a href="https://www.specnext.com/about/">ZX Spectrum Next</a>, a server, and a page manager for creating and editing content.</details></div>
 
-<br/>
 
 <div><details><summary name="NXtelWith"><b>How do I use NXtel with a ZX Spectrum Next?</b></summary><br/>
 Follow the installation instructions for the most recent release on the <a href="https://github.com/Threetwosevensixseven/NXtel/releases/latest">NXtel Releases</a>() page.</details></div>
 
-<br/>
 
 <div><details><summary name="NXtelWithout"><b>How do I use NXtel without a Spectrum Next?</b></summary><br/>
 Right now, the easiest way is to use Richard T Russell's BBC BASIC for SDL2.0 Telstar client, which runs on Windows, Mac OS, linux, android and ioS. Follow the instructions <a href="Using-NXtel-On-Windows,-MacOS,-Linux,-Android-Or-IOS">here</a>.</details></div>
 
-<br/>
 
 <div><details><summary name="Online"><b>How do I get my ZX Spectrum Next online?</summary><br/>
 You need an <a href="https://en.wikipedia.org/wiki/ESP8266">ESP 8266-01</a> wifi module. If you backed the <i>Spectrum Next Plus</i>, <i>Accelerated</i>, <i>Yours Truly</i> or <i>Ultimate</i> tiers of the <a href="https://www.kickstarter.com/projects/1835143999/zx-spectrum-next">Kickstarter campaign</a>, your Next will be fitted with an ESP module.
@@ -22,14 +19,12 @@ Otherwise, you should purchase an ESP 8266-01 module immediately. But don't worr
 <br /><br />
 If you have a hobbyist mentality, I also recommend you buy an <a href="https://www.ebay.co.uk/sch/i.html?_from=R40&_sacat=0&LH_BIN=1&_sop=2&_nkw=esp-01%20usb&rt=nc&LH_PrefLoc=2&_trksid=p2045573.m1684">ESP-01 USB adaptor</a>. Although sold as programmer adaptors, these also allow you to use or talk to an ESP-01 directly from your PC, which can be very useful for troubleshooting.</details></div>
 
-<br/>
 
 <div><details><summary name="Emulator"><b>Can I run NXtel in an emulator?</summary><br/>
 Right now, neither the <a href="https://github.com/chernandezba/zesarux">ZEsarUX</a> nor <a href="http://dailly.blogspot.com/2019/02/cspect-223.html">CSpect</a> emulators support emulation of the ESP-01 wifi module. However, recent versions of the <a href="http://www.desdes.com/products/oldfiles/">Zeus</a> development emulator will talk to a physical ESP plugged into a USB support. A monochrome version of NXtel will run inside Zeus, and in fact this is how NXtel is primarily developed. 
 <br /><br />
 Watch for an article explaining how to run NXtel inside Zeus soon.</details></div>
 
-<br/>
 
 ### Why do I get a core version error message loading NXtel?
 NXtel requires the Next core to be version 2.00.26 or higher. The loader will tell you if your core is too old. To update the core, follow the update instructions at the [Latest Distro](https://www.specnext.com/latestdistro/) page.
