@@ -3,6 +3,8 @@
 ### What is NXtel?
 NXtel is a complete viewdata BBS system using teletext graphics, designed to be used by modern, retro and mobile devices. We provide a dedicated client for the [ZX Spectrum Next](https://www.specnext.com/about/), a server, and a page manager for creating and editing content.   
 
+NXtel is accessed over tcp/ip using a network card, or a wifi modem retro devices.
+
 ### How do I use NXtel with a ZX Spectrum Next?
 Follow the installation instructions for the most recent release on the [NXtel Releases](https://github.com/Threetwosevensixseven/NXtel/releases/latest) page.
 
