@@ -63,7 +63,7 @@ It was pioneered in the UK during the 1970s and 1980s, and became popular (altho
 ### How do I download telesoftware?
 Connect to the _WENDY_ server and navigate to page `*8000#`. Use the menu on that index page to select the desired section (Next, Spectrum, etc). Select the menu number for the software item you want to download. The first frame displayed (the one ending with `a`) is a descriptive summary of the software. Press the `ENTER` key. The next page is the telesoftware header. It will say `Press DOWNLOAD key to start` at the bottom of the screen. It also contains the filename at the top of the screen. You will need this info later.
 
-If you are using the Next client, press the `SymbolShift+D` keys (`Ctrl+D` keys on a ps/2 keyboard). 
+If you are using the Next client, press the `SymbolShift+D` keys (`Ctrl+D` keys on a ps/2 keyboard). This is a simultanous press like you might do on a PC, not one after the other like a 48K Spectrum.
 
 If you are using the [BBC BASIC SDL2.0 client](#how-do-i-use-nxtel-without-a-spectrum-next), press the `F5` function key.
 
