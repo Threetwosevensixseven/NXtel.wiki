@@ -46,7 +46,7 @@ Generally you should always provide a route for the `Enter` key, as users expect
 ## Saving
 Click the `Save button to save. FIll in any other fields it complains about, and save again.
 
-## Viewing Your Page in NCtel
+## Viewing Your Page in NXtel
 Your page will be available instantly to view in any NXtel client. 
 
 Unless you added a route to your page from another page, you will need to enter your page number directly in the client. For example: `*10001234[Enter]`.
