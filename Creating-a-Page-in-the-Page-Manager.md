@@ -51,4 +51,4 @@ Your page will be available instantly to view in any NXtel client.
 
 Unless you added a route to your page from another page, you will need to enter your page number directly in the client. For example: `*10001234[Enter]`.
 
-Remember that in the Next client, the `*` key is acccess by `SymbolShift+B` (pressed at the same time, using SymbolShift like a modern shift key), or `Ctrl+B` if you have a ps/2 keyboard.
+Remember that in the Next client, the `*` key is accessed by `SymbolShift+B` (pressed at the same time, using SymbolShift like a modern shift key), or `Ctrl+B` if you have a ps/2 keyboard.
