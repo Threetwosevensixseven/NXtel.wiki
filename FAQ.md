@@ -9,7 +9,11 @@ NXtel is accessed over tcp/ip using a network card, or a wifi modem retro device
 Follow the installation instructions for the most recent release on the [NXtel Releases](https://github.com/Threetwosevensixseven/NXtel/releases/latest) page.
 
 ### How do I use NXtel without a Spectrum Next?
-Right now, the easiest way is to use Richard T Russell's BBC BASIC for SDL2.0 Telstar client, which runs on Windows, Mac OS, linux, android and ioS. Follow the instructions [here](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-On-Windows,-MacOS,-Linux,-Android-Or-IOS).
+Right now, there are two really easy ways to run NXtel.
+
+Mike Dailly's CSpect emulator for the ZX Spectrum Next runs on Windows, Mac OS and linux. Follow the instructions [here](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-in-CSpect).
+
+Richard T Russell's BBC BASIC for SDL2.0 Telstar client runs on Windows, Mac OS, linux, android and ioS. Follow the instructions [here](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-In-BBC-BASIC-for-SDL2).
 
 ### How do I get my ZX Spectrum Next online?
 You need an [ESP 8266-01](https://en.wikipedia.org/wiki/ESP8266) wifi module. If you backed the Spectrum Next Plus, Accelerated, Yours Truly or Ultimate tiers of the [Kickstarter campaign](https://www.kickstarter.com/projects/1835143999/zx-spectrum-next), your Next will be fitted with an ESP module.
