@@ -23,9 +23,9 @@ Otherwise, you should purchase an ESP 8266-01 module immediately. But don't worr
 If you have a hobbyist mentality, I also recommend you buy an [ESP-01 USB adaptor](https://www.ebay.co.uk/sch/i.html?_from=R40&_sacat=0&LH_BIN=1&_sop=2&_nkw=esp-01%20usb&rt=nc&LH_PrefLoc=2&_trksid=p2045573.m1684). Although sold as programmer adaptors, these also allow you to use or talk to an ESP-01 directly from your PC, which can be very useful for troubleshooting.
 
 ### Can I run NXtel in an emulator?
-Right now, neither the [ZEsarUX](https://github.com/chernandezba/zesarux) nor [CSpect](http://dailly.blogspot.com/2019/02/cspect-223.html) emulators support emulation of the ESP-01 wifi module. However, recent versions of the [Zeus](http://www.desdes.com/products/oldfiles/) development emulator will talk to a physical ESP plugged into a USB socket. A monochrome version of NXtel will run inside Zeus, and in fact this is how NXtel is primarily developed. 
+The [CSpect](http://dailly.blogspot.com/) Next emulator now emulates the ESP-01 wifi module, and will also talk to a physical ESP plugged into a USB socket. Read [this tutorial](Using-NXtel-in-CSpect) explaining how to run NXtel inside CSpect.
 
-Read [this tutorial](Running-NXtel-On-An-Emulator) explaining how to run NXtel inside Zeus.
+Recent versions of the [Zeus](http://www.desdes.com/products/oldfiles/) development emulator will also talk to a physical ESP plugged into a USB socket. A monochrome version of NXtel will run inside Zeus, and in fact this is how NXtel is primarily developed. Read [this tutorial](Running-NXtel-On-An-Emulator) explaining how to run NXtel inside Zeus.
 
 ### Why do I get a core version error message loading NXtel?
 NXtel requires the Next core to be version 2.00.26 or higher. The loader will tell you if your core is too old. To update the core, follow the update instructions at the [Latest Distro](https://www.specnext.com/latestdistro/) page.
