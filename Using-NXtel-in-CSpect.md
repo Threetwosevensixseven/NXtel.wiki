@@ -8,4 +8,14 @@ Note that this command line doesn't work launching CSpect from Powershell.
 
 CSpect can run on a Mac or Linux under Mono. In this environment, the command line needs to be adjusted to use the UNIX path separator:
 
-`CSpect.exe -sound -w2 -zxnext -mmc=./ NXtel.nex`
+`Mono CSpect.exe -sound -w2 -zxnext -mmc=./ NXtel.nex`
+
+The CSpect archive does not contain a NXtel.cfg file, but one will be created automatically upon first use.
+
+## Navigation
+
+Under CSpect, the Symbol-Shift key is mapped to the "<" key on a standard keyboard. To enter the <kbd>*</kbd> character you press <kbd><</kbd> + <kbd>B</kbd> (B being the key upon which the asterisk character appears on the classic Spectrum keyboard). Under Windows at least, the right Shift key is also an alias for Symbol-Shift.
+
+As when using NXtel on a Spectrum Next, the <kbd>Enter</kbd> key will send the "#" character required at the end of the familiar *000# sequence.
+
+The NXtel keyboard help page states that the <kbd>ESCAPE</kbd> key can be used to return to the main menu. By default, the escape key exits CSpect. You can suppress this behaviour by adding `-esc` to the CSpect command line.
