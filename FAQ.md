@@ -18,14 +18,14 @@ Richard T Russell's [BBC BASIC for SDL2.0](http://www.bbcbasic.co.uk/bbcsdl/) Te
 ### How do I get my ZX Spectrum Next online?
 You need an [ESP 8266-01](https://en.wikipedia.org/wiki/ESP8266) wifi module. If you backed the Spectrum Next Plus, Accelerated, Yours Truly or Ultimate tiers of the [Kickstarter campaign](https://www.kickstarter.com/projects/1835143999/zx-spectrum-next), your Next will be fitted with an ESP module.
 
-Otherwise, you should purchase an ESP 8266-01 module immediately. But don't worry, they're very cheap. If you don't mind waiting for them to be arrive from China, they can be bought [from eBay](https://www.ebay.co.uk/sch/i.html?_sop=2&LH_BIN=1&_from=R40&_sacat=0&_nkw=esp8266+esp01+serial+wifi+wireless+transceiver&_blrs=spell_check) for less than £1.50, with free shipping. They can also be obtained next-day from [Amazon Prime](https://www.amazon.co.uk/s/ref=sr_st_price-asc-rank?keywords=ESP8266+ESP-01S+Serial+WIFI+Wireless+Transceiver+Module&fst=as%3Aoff&rh=i%3Aaps%2Ck%3AESP8266+ESP-01S+Serial+WIFI+Wireless+Transceiver+Module%2Cp_76%3A419158031&qid=1551569730&sort=price-asc-rank), if you can't wait that long.
+Otherwise, you should purchase an ESP 8266-01 module immediately. But don't worry, they're very cheap. If you don't mind waiting for them to be arrive from China, they can be bought [from eBay](https://www.ebay.co.uk/sch/i.html?_sop=2&LH_BIN=1&_from=R40&_sacat=0&_nkw=esp8266+esp01+serial+wifi+wireless+transceiver&_blrs=spell_check) for less than £1.50, with free shipping. They can also be obtained next-day from [Amazon Prime](https://www.amazon.co.uk/s/ref=sr_st_price-asc-rank?keywords=ESP8266+ESP-01S+Serial+WIFI+Wireless+Transceiver+Module&fst=as%3Aoff&rh=i%3Aaps%2Ck%3AESP8266+ESP-01S+Serial+WIFI+Wireless+Transceiver+Module%2Cp_76%3A419158031&qid=1551569730&sort=price-asc-rank), if you can't wait that long. More information on fitting and configuring the module can be found at the [Official Spectrum Next Wiki ESP8266-01 page](https://specnext.dev/wiki/ESP8266-01).
 
 If you have a hobbyist mentality, I also recommend you buy an [ESP-01 USB adaptor](https://www.ebay.co.uk/sch/i.html?_from=R40&_sacat=0&LH_BIN=1&_sop=2&_nkw=esp-01%20usb&rt=nc&LH_PrefLoc=2&_trksid=p2045573.m1684). Although sold as programmer adaptors, these also allow you to use or talk to an ESP-01 directly from your PC, which can be very useful for troubleshooting. There's some anecdotal evidence suggesting that the red [OpenSmart](https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=ESP-01+USB+open+smart&_sacat=0&LH_TitleDesc=0&_osacat=0&_odkw=ESP-01+USB+CH340G&LH_TitleDesc=0) adaptors with switches might be easier to get working.
 
 ### Can I run NXtel in an emulator?
-The [CSpect](http://dailly.blogspot.com/) Next emulator now emulates the ESP-01 wifi module, and will also talk to a physical ESP plugged into a USB socket. Read [this tutorial](Using-NXtel-in-CSpect) explaining how to run NXtel inside CSpect.
+The [_CSpect_](http://dailly.blogspot.com/) Next emulator now emulates the ESP-01 wifi module, and will also talk to a physical ESP plugged into a USB socket. Read [this tutorial](Using-NXtel-in-CSpect) explaining how to run NXtel inside _CSpect_.
 
-Recent versions of the [Zeus](http://www.desdes.com/products/oldfiles/) development emulator will also talk to a physical ESP plugged into a USB socket. A monochrome version of NXtel will run inside Zeus, and in fact this is how NXtel is primarily developed. Read [this tutorial](Running-NXtel-On-An-Emulator) explaining how to run NXtel inside Zeus.
+Recent versions of the [_Zeus_](http://www.desdes.com/products/oldfiles/) development emulator will also talk to a physical ESP plugged into a USB socket. A monochrome version of NXtel will run inside _Zeus_, and in fact this is how NXtel is primarily developed. Read [this tutorial](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-in-Zeus) explaining how to run NXtel inside _Zeus_.
 
 ### Why do I get a core version error message loading NXtel?
 NXtel requires the Next core to be version 2.00.26 or higher. The loader will tell you if your core is too old. To update the core, follow the update instructions at the [Latest Distro](https://www.specnext.com/latestdistro/) page.
@@ -44,7 +44,7 @@ _WENDY_ is the main live server, where all the interesting content is. This is w
 _TEST_ is where we try out and test new features, without breaking the main live server. Sometimes you might need an experimental test version of the NXtel client to connect to this, which you can find [here](https://github.com/Threetwosevensixseven/NXtel/raw/master/bin/NXtel.nex). 
 
 ### How do I connect to other servers?
-There are a few other viewdata servers, maintained by enthusiastic retro communities. [Tetrachloromethane](http://www.ccl4.org/) is an anarchically humourous server which been on the scene the longest. [TELSTAR](https://glasstty.com/wiki/index.php/The_TELSTAR_Videotex_System) has a BBC Micro/Acorn focus, and [Teefax](https://github.com/peterkvt80/vbit-pi-stream/wiki/Teefax) is an established broadcast-oriented teletext service which now also has an experimental viewdata presence.
+There are a few other viewdata servers, maintained by enthusiastic retro communities. [Tetrachloromethane](http://www.ccl4.org/) is an anarchically humorous server which been on the scene the longest. [TELSTAR](https://glasstty.com/wiki/index.php/The_TELSTAR_Videotex_System) has a BBC Micro/Acorn focus, and [Teefax](https://github.com/peterkvt80/vbit-pi-stream/wiki/Teefax) is an established broadcast-oriented teletext service which now also has an experimental viewdata presence.
 
 Not all of the other servers fully work with the Next client yet, but we are actively working on ironing out the niggles.
 
@@ -53,7 +53,7 @@ You can add servers to the Next client by [editing](FAQ#how-do-i-edit-the-list-o
 ### How do I edit the list of servers in NXtel?
 The `NXtel.cfg` file always exists on the Next SD card, in the same directory that `NXtel.nex` resides. If it is missing, a new one will be created next time you run NXtel.
 
-Mount the SD card on your PC, and open this file in your favourite text editor. NXtel doesn't mind what line-endings are used in the file, so feel free to do this on Windows, Mac OS, linux, or even the Next itself (if you have a native text editor!).
+Mount the SD card on your PC, and open this file in your favourite text editor. NXtel doesn't mind what line-endings are used in the file, so feel free to do this on Windows, Mac OS, Linux, or even the Next itself (if you have a native text editor!).
 
 Copy an existing line, and change the URL number, description, hostname and port to the server's details. A maximum of 8 server entries are currently supported, and the URL numbers must run consecutively starting with 1. For example:
 
@@ -67,7 +67,7 @@ It was pioneered in the UK during the 1970s and 1980s, and became popular (altho
 ### How do I download telesoftware?
 Connect to the _WENDY_ server and navigate to page `*8000#`. Use the menu on that index page to select the desired section (Next, Spectrum, etc). Select the menu number for the software item you want to download. The first frame displayed (the one ending with `a`) is a descriptive summary of the software. Press the `ENTER` key. The next page is the telesoftware header. It will say `Press DOWNLOAD key to start` at the bottom of the screen. It also contains the filename at the top of the screen. You will need this info later.
 
-If you are using the Next client, press the `SymbolShift+D` keys (`Ctrl+D` keys on a ps/2 keyboard). This is a simultanous press like you might do on a PC, not one after the other like a 48K Spectrum.
+If you are using the Next client, press the `SymbolShift+D` keys (`Ctrl+D` keys on a ps/2 keyboard). This is a simultaneous press like you might do on a PC, not one after the other like a 48K Spectrum.
 
 If you are using the [BBC BASIC SDL2.0 client](#how-do-i-use-nxtel-without-a-spectrum-next), press the `F5` function key.
 
@@ -131,9 +131,15 @@ Then after that, perhaps a version that will work with the [Spectranet](https://
 
 ### What is the ESP 8266-01 wifi module?
 
+An ESP8266 ESP-01 module provides access to 802.11 b/g/n 2.5 Ghz wifi networks. It provides a modem-like "AT" interface to the host computer.
+
 ### How is the ESP supported on the ZX Spectrum Next?
 
+The wifi module makes use of the on-board UART (Universal Asynchronous Receiver-Transmitter) of the Spectrum Next. The [ESP8266-01 page on the official Spectrum Next wiki](https://specnext.dev/wiki/ESP8266-01) has more information.
+
 ### How can I use the ESP in my own projects?
+
+Yes, the [Spectrum Next Developers Wiki](https://specnext.dev/wiki/ESP8266-01) describes how to make a connection using the module from Spectrum BASIC.
 
 ### How can I monitor or debug ESP wifi traffic?
 
