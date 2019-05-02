@@ -7,4 +7,4 @@ ZEsarUX does not yet have any UART emulation.
 
 CSpect emulates the Next wifi module from version 2.7.0. See [Using NXtel in CSpect](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-in-CSpect) for instructions.
 
-[_Zeus_](http://www.desdes.com/products/oldfiles/index.htm) is a fully-functional development assembler, IDE and emulator, running on Windows. It also has UART emulation. See [Using NXtel in Zeus](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-in-Zeus) for instructions.
+[_Zeus_](http://www.desdes.com/products/oldfiles/index.htm) is a fully-functional development assembler, IDE and emulator, running on Windows. It also has UART emulation in it's experimental build. See [Using NXtel in Zeus](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-in-Zeus) for instructions.
