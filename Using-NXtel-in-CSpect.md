@@ -18,7 +18,11 @@ Under _CSpect_, the Symbol-Shift key is mapped to the <kbd><</kbd> key on a stan
 
 As when using NXtel on a Spectrum Next, the <kbd>Enter</kbd> key will send the "#" character required at the end of the familiar *000# sequence.
 
-The NXtel keyboard help page states that the <kbd>ESCAPE</kbd> key can be used to return to the main menu. By default, the escape key exits _CSpect_. You can suppress this behaviour by adding `-esc` to the _CSpect_ command line.
-
+| Keystroke | Action |
+| --- | --- |
+| <kbd><</kbd> + <kbd>B</kbd> | Type "*" |
+| <kbd>Right-shift</kbd> + <kbd>B</kbd> | Type "*" |
+| <kbd>Enter</kbd> | Next page / "#" |
+| <kbd>Left-Shift</kbd> + <kbd>Space</kbd> | Disconnect and return to menu |
 
 See also: [Running NXtel on an Emulator](https://github.com/Threetwosevensixseven/NXtel/wiki/Running-NXtel-On-An-Emulator)
