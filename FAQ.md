@@ -103,6 +103,8 @@ Then after that, perhaps a version that will work with the [Spectranet](https://
 
 ### Can I use NXtel with esxDOS instead of NextZXOS?
 
+No, unfortunately. `NXtel.nex` is loaded using the `.nexload` dot command, and esxDOS dot commands prefer to exit to BASIC instead of a machine code program.
+
 ### What's the difference between NXtel, ViewData, videotex, teletext and a BBS?
 
 ### Why is it called NXtel?
