@@ -25,7 +25,7 @@ Right-click on `NXtel`, and choose `Properties`. Add the end of the `Target`, ad
 ![Shortcut properties image](https://github.com/Threetwosevensixseven/NXtel/raw/master/images/telstar-shortcut.png)
 
 If you're feeling fancy you can also change the icon with the `Change Icon` button. You can download a NXtel icon from 
-<a href="https://github.com/Threetwosevensixseven/NXtel/raw/master/server/NXtelServer/NXtel.ico" download="download">here</a>.
+<a href="https://github.com/Threetwosevensixseven/NXtel/raw/master/server/NXtelServer/NXtel.ico" download>here</a>.
 
 Then click `OK`.
 
