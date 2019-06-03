@@ -116,7 +116,7 @@ Then after that, perhaps a version that will work with the [Spectranet](https://
 ### How do I get started creating NXtel or teletext pages?
 The NXtel [Page Manager](#what-is-the-nxtel-page-manager) uses a special version of the _[Edit-TF](https://edit.tf/)_ teletext editor. 
 
-You can play around with _Edit-TF_ [in your web browser](https://edit.tf/), and learn to create pages without needing [a NXtel account](#how-can-i-get-involved-with-creating-content-pages-on-nxtel). Pages you create are stored in the _Edit-TF_ URL, so remember to bookmark your creations for later use!
+You can play around with _Edit-TF_ [in your web browser](https://edit.tf/), and learn to create pages without needing [a NXtel account](#how-can-i-get-involved-with-creating-content-pages-on-nxtel). Pages you create are stored in the long _Edit-TF_ URL, so remember to bookmark your creations for later use!
 
 Here is an _Edit-TF_ [video tutorial](https://youtu.be/S5WNmw9AHWQ), and a short [how-to document](https://edit.tf/doc/handy-howto.pdf).
 
