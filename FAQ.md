@@ -118,7 +118,7 @@ The NXtel [Page Manager](#what-is-the-nxtel-page-manager) uses a special version
 
 You can play around with _edit-tf_ [in your web browser](https://edit.tf/), and learn to create pages without needing [a NXtel account](#how-can-i-get-involved-with-creating-content-pages-on-nxtel). Pages you create are stored in the _edit-tf_ URL, so remember to bookmark your creations for later use!
 
-Here is an _edit-tf_ [video tutorial](https://youtu.be/S5WNmw9AHWQ).
+Here is an _edit-tf_ [video tutorial](https://youtu.be/S5WNmw9AHWQ), and a short [how-to document](https://edit.tf/doc/handy-howto.pdf).
 
 ### Can I or my retro group run our own NXtel server?
 
