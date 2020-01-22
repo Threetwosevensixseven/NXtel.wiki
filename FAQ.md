@@ -9,7 +9,9 @@ NXtel is accessed over tcp/ip using a network card, or a wifi modem retro device
 Follow the installation instructions for the most recent release on the [NXtel Releases](https://github.com/Threetwosevensixseven/NXtel/releases/latest) page.
 
 ### How do I use NXtel without a Spectrum Next?
-Right now, there are two really easy ways to run NXtel.
+Right now, there are three really easy ways to run NXtel.
+
+The very easiest way is to use Simon Laszcz's [vd-view](https://vd-view.azurewebsites.net/) client in your web browser.
 
 Mike Dailly's [CSpect](http://dailly.blogspot.com/) emulator for the Spectrum Next runs NXtel on Windows, Mac OS and linux. Because it's a Next emulator, you can see NXtel in its full glory, as people with a real Next would! Follow the instructions [here](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-in-CSpect).
 
