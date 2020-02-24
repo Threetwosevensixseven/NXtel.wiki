@@ -1,1 +1,1 @@
-.
+We've made the NXtel software and invited you to use it, but our vision for the service is a vibrant range of Next, Spectrum and other retro pages made by the community. Our hope is that there is always something different and interesting every time you connect and look around. So please, follow these steps to get started!
