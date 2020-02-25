@@ -17,7 +17,7 @@ After you've registered an account and can login successfully, email info@nxtel.
 * A hardware blog
 * Something else (please give details)
 
-The reason we'd like to know is that, similar to [Ceefax](https://en.wikipedia.org/wiki/Ceefax) or [Prestel](https://en.wikipedia.org/wiki/Prestel), we keep similar pages grouped together, and we want to keep NXtel tidy and make your pages easy for other people to find.
+The reason we'd like to know is that, similar to [Ceefax](https://en.wikipedia.org/wiki/Ceefax) or [Prestel](https://en.wikipedia.org/wiki/Prestel), we keep similar pages grouped together, and we want to keep NXtel tidy and make your pages easy for other people to find!
 
 We will process your application, and email back to confirm. Your email will contain a range of page numbers that's yours to do what you want with. If you didn't say why you wanted your pages, you'll get a personal page.
 
