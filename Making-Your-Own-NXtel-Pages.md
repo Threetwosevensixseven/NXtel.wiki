@@ -22,3 +22,4 @@ The reason we'd like to know is that, similar to [Ceefax](https://en.wikipedia.o
 
 We will process your application, and email back to confirm. Your email will contain a range of page numbers that's yours to do what you want with. If you didn't say why you wanted your pages, you'll get a personal page.
 
+## 3) Creating a Page
