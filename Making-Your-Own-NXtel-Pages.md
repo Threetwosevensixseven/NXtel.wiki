@@ -15,7 +15,7 @@ After you've registered an account and can login successfully, email info@nxtel.
 * A software blog
 * A game dev blog
 * A hardware blog
-* Teletext art
+* A gallery for your teletext art
 * Something else (please give details)
 
 The reason we'd like to know is that, similar to [Ceefax](https://en.wikipedia.org/wiki/Ceefax) or [Prestel](https://en.wikipedia.org/wiki/Prestel), we keep similar pages grouped together, and we want to keep NXtel tidy and make your pages easy for other people to find!
