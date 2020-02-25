@@ -4,7 +4,7 @@ We've made the NXtel software and invited you to use it, and our vision for the 
 
 The first step is to register an account at the [NXtel Dashboard](http://dashboard.nxtel.org/) website. You can do this by following the instructions in [this tutorial](https://github.com/Threetwosevensixseven/NXtel/wiki/Register-a-NXtel-Dashboard-Account).
 
-## 2) Apply to be a Page Editor 
+## 2) Apply for Your Page(s)
 
 After you've registered an account and can login successfully, email info@nxtel.org from the same email address, saying that you want to be a page editor, and what you want your pages for, which is probably one or more of of the following:
 
