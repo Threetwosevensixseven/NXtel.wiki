@@ -169,4 +169,8 @@ Yes, the [Spectrum Next Developers Wiki](https://specnext.dev/wiki/ESP8266-01) d
 
 ### Can I use the NXtel teletext renderer or INI file parser in my own projects?
 
+### I see that NXtel does _\<Some Thing\>_. I had a great idea that you should make it do _\<Some Completely Different Thing\>_ instead
+
+No, do it yourself. NXtel is [open source](https://github.com/Threetwosevensixseven/NXtel/blob/master/LICENSE).
+
 
