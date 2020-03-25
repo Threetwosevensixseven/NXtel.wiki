@@ -45,7 +45,7 @@ On the ZX Spectrum Next keyboard, to go to page 91 (for example):
 1. Type `1` (this sends `1` to the server)
 1. Type `ENTER` (this sends `ENTER` to the server)
 
-### The keys I type not echoed to the screen as I type them ###
+### The keys I type are not echoed to the screen as I type them ###
 No, they're not. This might change in future, to better support interactive gateways and text adventures, but it requires a big change to the way the NXtel client works. So don't hold your breath.
 
 A short beep is made every time a key is sent to the server. No beep is made when `SYMBOL SHIFT`, `CAPS SHIFT` or 'EXTEND MODE` are held or released.
