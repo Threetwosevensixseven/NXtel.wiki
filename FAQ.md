@@ -133,7 +133,7 @@ No, unfortunately. `NXtel.nex` is loaded using the `.nexload` dot command, and e
 ### What's the difference between NXtel, ViewData, videotex, teletext and a BBS?
 
 ### Why is it called NXtel?
-The NXtel name is a nod to its 1970s ancestor, [Prestel](https://en.wikipedia.org/wiki/Prestel). Prestel was short for **PRES**s **TEL**ephone. Although NXtel uses [tcp/ip](https://en.wikipedia.org/wiki/Internet_protocol_suite) rather than telephones and modems, we still thought NXtel was a good name. The NX stands for Next.
+The NXtel name is a nod to its 1970s ancestor, [Prestel](https://en.wikipedia.org/wiki/Prestel). Prestel was short for **PRES**s **TEL**ephone. Although NXtel uses [tcp/ip](https://en.wikipedia.org/wiki/Internet_protocol_suite) rather than telephones and modems, we still thought NXtel was a good name. The **NX** stands for **N**e**X**t.
 
 ### What is the NXtel Client?
 
