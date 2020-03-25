@@ -32,6 +32,25 @@ The [_CSpect_](http://dailly.blogspot.com/) Next emulator now emulates the ESP-0
 
 Recent versions of the [_Zeus_](http://www.desdes.com/products/oldfiles/) development emulator will also talk to a physical ESP plugged into a USB socket. A monochrome version of NXtel will run inside _Zeus_, and in fact this is how NXtel is primarily developed. Read [this tutorial](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-in-Zeus) explaining how to run NXtel inside _Zeus_.
 
+### Why does the # key not do anything? ###
+NXtel follows the conventions Prestel established in the 1970s. Prestel was originally operated from a telephone keypad over a modem, so it only used keys `0` to `9`, `*` (Star) and `#` (Hash). `*` was the special function key and `#` was the send key. Later, Prestel was used from terminals and home computers, and send was typically mapped to the `ENTER` or `RETURN` keys. However the onscreen pages continued to refer to send as `#`.
+
+Likewise in the present day, pages on the NXtel and TELSTAR servers refer to send as `#`, and the NXtel client (and other modern clients like TELSTAR and vd-view map it to the `ENTER` key.
+
+### How do I go directly to a page number? ###
+On the ZX Spectrum Next keyboard, to go to page 91 (for example):
+1. Press `SYMBOL SHIFT`
+1. Type `B` (this sends `*` to the server)
+1. Release `SYMBOL SHIFT`
+1. Type `9` (this sends `9` to the server)
+1. Type `1` (this sends `1` to the server)
+1. Type `ENTER` (this sends `ENTER` to the server)
+
+### The keys I type not echoed to the screen as I type them ###
+No, they're not. This might change in future, to better support interactive gateways and text adventures, but it requires a big change to the way the NXtel client works. So don't hold your breath.
+
+A short beep is made every time a key is sent to the server. No beep is made when `SYMBOL SHIFT`, `CAPS SHIFT` or 'EXTEND MODE` are held or released.
+
 ### Why do I get a core version error message loading NXtel?
 NXtel requires the Next core to be version 2.00.26 or higher. The loader will tell you if your core is too old. To update the core, follow the update instructions at the [Latest Distro](https://www.specnext.com/latestdistro/) page.
 
