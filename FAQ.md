@@ -121,8 +121,10 @@ However, we are planning another version of NXtel that will work with a [WiFi mo
 Then after that, perhaps a version that will work with the [Spectranet](https://www.bytedelight.com/?p=3518) interface...
 
 ### Why no attribute clash?
+The NXtel client for the Spectrum Next uses [layer 2](https://wiki.specnext.dev/Layer_2), which can display 256 colours on screen at once. Each pixel on the 256x192 resolution can individually be a different colour, chosen from a palette of 512 colours. This screen mode is specific to the Spectrum Next.
 
 ### How fast can NXtel run and download data?
+The NXtel client for the Spectrum Next currentlty runs at 115,200 bits per second, which is the default baud rate of the ESP8266-01 wifi module in the Next.
 
 ### Can I use NXtel with esxDOS instead of NextZXOS?
 
