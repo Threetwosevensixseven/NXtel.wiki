@@ -7,7 +7,6 @@ NXtel is accessed over tcp/ip using a network card, or a wifi modem retro device
 
 <a href="https://github.com/Threetwosevensixseven/NXtel/wiki/images/welcome.png" target="_blank"><img src="https://github.com/Threetwosevensixseven/NXtel/wiki/images/welcome.png" alt="NXtel Welcome Page" width="300"></a>
 
-
 ### How do I use NXtel with a ZX Spectrum Next?
 Follow the installation instructions for the most recent release on the [NXtel Releases](https://github.com/Threetwosevensixseven/NXtel/releases/latest) page.
 
@@ -32,7 +31,7 @@ The [_CSpect_](http://dailly.blogspot.com/) Next emulator now emulates the ESP-0
 
 Recent versions of the [_Zeus_](http://www.desdes.com/products/oldfiles/) development emulator will also talk to a physical ESP plugged into a USB socket. A monochrome version of NXtel will run inside _Zeus_, and in fact this is how NXtel is primarily developed. Read [this tutorial](https://github.com/Threetwosevensixseven/NXtel/wiki/Using-NXtel-in-Zeus) explaining how to run NXtel inside _Zeus_.
 
-### Why does the # key not do anything? ###
+### Why does the hash key not do anything? ###
 NXtel follows the conventions Prestel established in the 1970s. Prestel was originally operated from a telephone keypad over a modem, so it only used keys `0` to `9`, `*` (Star) and `#` (Hash). `*` was the special function key and `#` was the send key. Later, Prestel was used from terminals and home computers, and send was typically mapped to the `ENTER` or `RETURN` keys. However the onscreen pages continued to refer to send as `#`.
 
 Likewise in the present day, pages on the NXtel and TELSTAR servers refer to send as `#`, and the NXtel client (and other modern clients like TELSTAR and vd-view map it to the `ENTER` key.
