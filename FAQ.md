@@ -45,10 +45,12 @@ On the ZX Spectrum Next keyboard, to go to page 91 (for example):
 1. Type `1` (this sends `1` to the server)
 1. Type `ENTER` (this sends `ENTER` to the server)
 
-### The keys I type are not echoed to the screen as I type them ###
-No, they're not. This might change in future, to better support interactive gateways and text adventures, but it requires a big change to the way the NXtel client works. So don't hold your breath.
+### Why are the keys I type are not echoed to the screen as I type them? ###
+This is the way [Prestel](https://en.wikipedia.org/wiki/Prestel) and similar services have always worked, since the 1970s. Modern servers such as TELSTAR and Tetrachloromethane don't normally either, even when connected to from other viewdata clients. Strictly speaking remote echo is something that the server does, although the client also has to support it.
 
-A short beep is made every time a key is sent to the server. No beep is made when `SYMBOL SHIFT`, `CAPS SHIFT` or 'EXTEND MODE` are held or released.
+In the future, the NXtel server and client may support remote echo on certain pages, such as when login details are entered or interactive adventure games are played.
+
+Currently a short beep is made every time a key is sent to the server. No beep is made when `SYMBOL SHIFT`, `CAPS SHIFT` or 'EXTEND MODE` are held or released.
 
 ### Why do I get a core version error message loading NXtel?
 NXtel requires the Next core to be version 2.00.26 or higher. The loader will tell you if your core is too old. To update the core, follow the update instructions at the [Latest Distro](https://www.specnext.com/latestdistro/) page.
