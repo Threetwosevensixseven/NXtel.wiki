@@ -50,7 +50,7 @@ This is the way [Prestel](https://en.wikipedia.org/wiki/Prestel) and similar ser
 
 In the future, the NXtel server and client may support remote echo on certain pages, such as when login details are entered or interactive adventure games are played.
 
-Currently a short beep is made every time a key is sent to the server. No beep is made when `SYMBOL SHIFT`, `CAPS SHIFT` or 'EXTEND MODE` are held or released.
+Currently a short beep is made every time a key is sent to the server. No beep is made when `SYMBOL SHIFT`, `CAPS SHIFT` or `EXTEND MODE` are held or released.
 
 ### Why do I get a core version error message loading NXtel?
 NXtel requires the Next core to be version 2.00.26 or higher. The loader will tell you if your core is too old. To update the core, follow the update instructions at the [Latest Distro](https://www.specnext.com/latestdistro/) page.
